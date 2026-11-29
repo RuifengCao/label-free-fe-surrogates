@@ -1,0 +1,116 @@
+EXPLORATORY: not planned before the stamp; the sample is spent; no test. Per cent unless a line says otherwise.
+
+1. Sign of the judged error (positive: the surrogate's moment is above the reference at the same ring rotation)
+  seed 5: 83.5% of the pairs positive; signed median 0.784, p10 -0.210, p90 1.922, smallest -1.25, largest 5.87
+    share positive by level: 0.0625: 67%  0.125: 69%  0.25: 86%  0.375: 83%  0.5: 88%  0.75: 92%  1: 100%
+  seed 6: 86.2% of the pairs positive; signed median 0.785, p10 -0.193, p90 1.632, smallest -1.57, largest 6.90
+    share positive by level: 0.0625: 77%  0.125: 67%  0.25: 91%  0.375: 83%  0.5: 91%  0.75: 95%  1: 100%
+  seed 7: 85.3% of the pairs positive; signed median 0.895, p10 -0.182, p90 1.969, smallest -1.40, largest 6.99
+    share positive by level: 0.0625: 70%  0.125: 73%  0.25: 84%  0.375: 83%  0.5: 88%  0.75: 98%  1: 100%
+  signed, at the same device rotation, the three seeds pooled: moment error median +0.131, share positive 94%; ring rotation error median -0.954, share negative 83%
+    level 0.0625: ring rotation error median -0.47, share negative 70%; moment error median +0.090
+    level 0.125: ring rotation error median -0.32, share negative 68%; moment error median +0.061
+    level 0.25: ring rotation error median -0.80, share negative 85%; moment error median +0.080
+    level 0.375: ring rotation error median -0.78, share negative 83%; moment error median +0.097
+    level 0.5: ring rotation error median -0.95, share negative 84%; moment error median +0.148
+    level 0.75: ring rotation error median -1.90, share negative 95%; moment error median +0.317
+    level 1: ring rotation error median -2.98, share negative 95%; moment error median +0.951
+
+2. How many pairs and members lie above round values (condensed reading)
+  seed 5: pairs above 2%: 37, above 3%: 9, above 5%: 2, above 10%: 0 of 448; members whose largest error is above 3%: 6, above 5%: 2 of 64
+  seed 6: pairs above 2%: 21, above 3%: 8, above 5%: 2, above 10%: 0 of 448; members whose largest error is above 3%: 6, above 5%: 2 of 64
+  seed 7: pairs above 2%: 42, above 3%: 11, above 5%: 2, above 10%: 0 of 448; members whose largest error is above 3%: 8, above 5%: 2 of 64
+
+3. Do the three seeds make their errors in the same places?
+  seeds 5 and 6: Spearman over 448 pairs 0.85 (signed values 0.91); over 64 member means 0.90
+  seeds 5 and 7: Spearman over 448 pairs 0.88 (signed values 0.92); over 64 member means 0.91
+  seeds 6 and 7: Spearman over 448 pairs 0.87 (signed values 0.92); over 64 member means 0.91
+  the per-pair median over the seeds has median 0.840 and p90 1.829
+  the mean of the three seeds' signed errors (the three readings averaged, to first order): median 0.864, p90 1.827, largest 6.59
+
+4. The spread of the three seeds as a pointer to the pairs with the larger errors (rank statistics; no threshold)
+  spread over 448 pairs, percentage points: median 0.39, p90 0.76, largest 1.57
+  spread against the error (median over the seeds), 448 pairs: Spearman +0.24 (p 2.7e-07)
+  gate_0002 at level 1 (above 5% in a seed): rank 7 of 448 by spread
+  gate_0003 at level 1 (above 5% in a seed): rank 10 of 448 by spread
+  the ten pairs with the largest spread: gate_0003 0.125: spread 1.57, errors 1.4/1.5/2.9; gate_0059 0.0625: spread 1.53, errors 0.9/0.6/0.2; gate_0002 0.0625: spread 1.38, errors 1.4/1.3/2.6; gate_0016 0.5: spread 1.32, errors 1.6/0.2/0.8; gate_0003 0.0625: spread 1.27, errors 1.7/1.7/3.0; gate_0059 0.125: spread 1.26, errors 0.1/1.3/0.6; gate_0002 1: spread 1.25, errors 5.1/6.3/6.4; gate_0056 0.0625: spread 1.25, errors 0.4/0.8/0.3; gate_0002 0.125: spread 1.23, errors 0.7/0.9/1.9; gate_0003 1: spread 1.12, errors 5.9/6.9/7.0
+  pairs with an error above 2% in seed 5: 37; probability that such a pair has a larger spread than a pair at or below: 0.760; their spreads' median 0.60 against 0.37
+  pairs with an error above 2% in seed 6: 21; probability that such a pair has a larger spread than a pair at or below: 0.725; their spreads' median 0.53 against 0.38
+  pairs with an error above 2% in seed 7: 42; probability that such a pair has a larger spread than a pair at or below: 0.772; their spreads' median 0.62 against 0.37
+  pairs with an error above 3% in seed 5: 9; probability that such a pair has a larger spread than a pair at or below: 0.827; their spreads' median 0.86 against 0.38
+  pairs with an error above 3% in seed 6: 8; probability that such a pair has a larger spread than a pair at or below: 0.809; their spreads' median 0.82 against 0.38
+  pairs with an error above 3% in seed 7: 11; probability that such a pair has a larger spread than a pair at or below: 0.841; their spreads' median 0.80 against 0.38
+  pairs with an error above 5% in seed 5: 2; probability that such a pair has a larger spread than a pair at or below: 0.984; their spreads' median 1.19 against 0.39
+  pairs with an error above 5% in seed 6: 2; probability that such a pair has a larger spread than a pair at or below: 0.984; their spreads' median 1.19 against 0.39
+  pairs with an error above 5% in seed 7: 2; probability that such a pair has a larger spread than a pair at or below: 0.984; their spreads' median 1.19 against 0.39
+
+5. Error against the five family parameters (member mean over the levels, median over the seeds; Spearman, 64 members)
+  tp: with the member mean -0.34 (p 5.3e-03); with the member's largest -0.25 (p 4.6e-02); range in the sample 10.1 to 24.9
+  e1: with the member mean -0.05 (p 6.8e-01); with the member's largest -0.12 (p 3.4e-01); range in the sample 55.1 to 74.6
+  e2: with the member mean -0.06 (p 6.2e-01); with the member's largest -0.08 (p 5.3e-01); range in the sample 55.4 to 74.8
+  fy: with the member mean +0.23 (p 7.3e-02); with the member's largest -0.15 (p 2.4e-01); range in the sample 345.2 to 458.6
+  Np: with the member mean -0.38 (p 2.0e-03); with the member's largest -0.19 (p 1.3e-01); range in the sample 62.3 to 129.6
+  by plate thickness (the three seeds pooled, pairs):
+    10 to 12.5 mm: 7 members, median 1.373, p90 3.732, largest 6.99
+    12.5 to 15 mm: 13 members, median 0.841, p90 1.723, largest 3.26
+    15 to 20 mm: 26 members, median 0.875, p90 1.726, largest 3.02
+    20 to 25 mm: 18 members, median 0.680, p90 1.685, largest 3.53
+  thin plates, the three seeds pooled, by level median/largest: 0.0625: 1.21/3.0  0.125: 0.89/2.9  0.25: 0.89/1.9  0.375: 0.95/1.9  0.5: 1.34/2.8  0.75: 2.35/4.9  1: 3.40/7.0
+  the other plates, the three seeds pooled, by level median/largest: 0.0625: 0.60/2.1  0.125: 0.50/2.4  0.25: 0.76/3.0  0.375: 0.75/2.1  0.5: 0.72/3.5  0.75: 0.97/2.4  1: 1.42/3.4
+
+6. The members with the largest errors (member's largest over its levels, median over the seeds), with their parameters
+    member      tp mm   e1 mm   e2 mm   fy MPa   Np kN   largest: s5 / s6 / s7 (level of the largest)   member mean, median over seeds
+    gate_0003   10.13    70.2    57.2    350.4    83.2   5.87 (1) / 6.90 (1) / 6.99 (1)   2.62
+    gate_0002   10.39    70.8    70.7    354.2    99.2   5.11 (1) / 6.31 (1) / 6.37 (1)   2.11
+    gate_0051   11.46    57.5    71.2    354.9    72.5   3.71 (1) / 3.29 (1) / 4.23 (1)   1.48
+    gate_0021   12.07    74.1    66.3    356.8    63.2   3.20 (1) / 3.40 (1) / 4.05 (1)   1.42
+    gate_0044   10.84    66.4    55.4    385.8    85.8   2.93 (1) / 3.18 (1) / 3.72 (1)   1.40
+    gate_0030   21.33    55.1    74.4    347.1   122.7   3.09 (1) / 3.02 (1) / 3.43 (1)   1.01
+    gate_0013   13.79    62.1    72.1    356.8    64.5   2.95 (1) / 2.61 (1) / 3.26 (1)   1.09
+    gate_0059   23.61    62.6    57.1    438.8   121.9   3.53 (0.5) / 2.90 (0.5) / 2.63 (0.5)   0.95
+    gate_0050   18.08    55.4    74.8    458.6    66.9   2.78 (1) / 2.40 (1) / 2.80 (1)   1.62
+    gate_0001   10.18    65.0    70.7    434.7    71.9   1.92 (0.25) / 2.57 (1) / 2.96 (1)   1.69
+    gate_0003: rank of each parameter among the 64 (1 = smallest): tp 1, e1 54, e2 11, fy 4, Np 28
+    gate_0002: rank of each parameter among the 64 (1 = smallest): tp 3, e1 57, e2 45, fy 5, Np 40
+
+7. A bootstrap over members (10,000 resamples of the members with replacement, the same members for the three seeds; numpy default_rng(0))
+  the gate's two statistics (median over the seeds): median 2.5% to 97.5%: 0.738 to 0.994; p90: 1.742 to 2.048; largest p90 in any resample 2.199
+  resamples in which a line is crossed: median 0, p90 0 of 10000
+
+8. The development's members by kind, with the gate's three seeds (condensed reading; watched members)
+  16 drawn at random (eval_): median/p90/largest  s5 0.90/2.10/3.27   s6 0.90/1.84/3.43   s7 1.05/2.25/4.04
+  11 picked by hand (dev_): median/p90/largest  s5 1.36/3.26/7.81   s6 1.28/3.01/9.21   s7 1.32/3.79/9.22
+  4 tested splices (tested_): median/p90/largest  s5 0.71/1.39/1.75   s6 0.43/1.19/1.36   s7 0.73/1.63/1.70
+
+9. The amplitude condensation on the sample
+  seed 5: amplitude smallest 0.975, median 1.0000, largest 1.021; at a bound in 0 of 448; search not converged within its 12 evaluations in 37; the judged error is smaller after the condensation in 63% of the pairs; largest error raw 8.48, condensed 5.87
+    the pair with the largest raw error: gate_0003 (plate 10.1 mm) at level 1: raw 8.5, condensed 5.9
+  seed 6: amplitude smallest 0.982, median 1.0003, largest 1.042; at a bound in 0 of 448; search not converged within its 12 evaluations in 35; the judged error is smaller after the condensation in 65% of the pairs; largest error raw 12.61, condensed 6.90
+    the pair with the largest raw error: gate_0003 (plate 10.1 mm) at level 1: raw 12.6, condensed 6.9
+  seed 7: amplitude smallest 0.978, median 1.0000, largest 1.037; at a bound in 0 of 448; search not converged within its 12 evaluations in 29; the judged error is smaller after the condensation in 67% of the pairs; largest error raw 12.02, condensed 6.99
+    the pair with the largest raw error: gate_0003 (plate 10.1 mm) at level 1: raw 12.0, condensed 7.0
+
+10. Other diagnostics of the rows, condensed reading, against the labelled solution at the same device rotation
+  largest |bolt force / reference - 1| over the bolts
+    seed 5: 1.37/6.89/15.18 (median/p90/largest); by level 0.0625: 0.34/0.72/1.0  0.125: 0.61/1.56/2.9  0.25: 1.39/4.86/7.0  0.375: 3.76/7.35/10.7  0.5: 2.61/8.35/13.1  0.75: 2.86/7.94/15.2  1: 2.10/10.41/15.1; worst pair gate_0021 (plate 12.1 mm) at level 0.75
+    seed 6: 1.68/8.00/21.29 (median/p90/largest); by level 0.0625: 0.33/0.71/1.2  0.125: 0.55/1.40/3.0  0.25: 1.64/4.10/6.3  0.375: 4.07/7.67/11.7  0.5: 3.13/9.87/15.0  0.75: 3.59/10.38/17.1  1: 3.17/14.80/21.3; worst pair gate_0013 (plate 13.8 mm) at level 1
+    seed 7: 1.76/8.11/18.88 (median/p90/largest); by level 0.0625: 0.43/0.75/1.1  0.125: 0.57/1.67/3.3  0.25: 1.54/5.68/7.7  0.375: 4.38/8.61/13.1  0.5: 4.11/9.55/14.7  0.75: 3.32/9.74/15.7  1: 3.65/12.63/18.9; worst pair gate_0013 (plate 13.8 mm) at level 1
+  relative L2 error of the displacements
+    seed 5: 1.31/3.21/6.62 (median/p90/largest); by level 0.0625: 0.98/1.68/2.0  0.125: 0.87/1.62/2.3  0.25: 0.92/1.77/2.4  0.375: 0.96/1.44/2.0  0.5: 1.36/2.63/5.6  0.75: 2.12/3.88/5.7  1: 3.14/4.89/6.6; worst pair gate_0003 (plate 10.1 mm) at level 1
+    seed 6: 1.31/2.78/7.91 (median/p90/largest); by level 0.0625: 1.26/1.95/2.8  0.125: 1.03/1.67/2.4  0.25: 0.97/1.54/1.9  0.375: 1.05/1.56/1.8  0.5: 1.15/2.48/4.5  0.75: 2.04/3.06/5.4  1: 2.65/4.42/7.9; worst pair gate_0003 (plate 10.1 mm) at level 1
+    seed 7: 1.42/3.26/7.90 (median/p90/largest); by level 0.0625: 1.24/1.83/2.9  0.125: 1.06/1.88/2.8  0.25: 1.30/2.13/2.8  0.375: 1.24/1.85/2.1  0.5: 1.27/2.44/4.2  0.75: 2.22/3.51/6.1  1: 3.22/5.38/7.9; worst pair gate_0003 (plate 10.1 mm) at level 1
+  overlap of the contact zone with the reference's (intersection over union)
+    seed 5: median 0.971, p10 0.941, smallest 0.850; pairs with 0: 0, with 1: 0
+    seed 6: median 0.975, p10 0.947, smallest 0.860; pairs with 0: 0, with 1: 1
+    seed 7: median 0.969, p10 0.935, smallest 0.856; pairs with 0: 0, with 1: 0
+  overlap of the plastic zone (1 if both are empty, 0 if only one is)
+    seed 5: median 0.845, p10 0.631, smallest 0.000; pairs with 0: 13, with 1: 146
+    seed 6: median 0.844, p10 0.654, smallest 0.000; pairs with 0: 11, with 1: 146
+    seed 7: median 0.843, p10 0.616, smallest 0.000; pairs with 0: 15, with 1: 143
+  seed 5: energy gap negative in 0 pairs; the moment error at the same device rotation within the bound that follows from the gap in 448 of 448; bound median 4.2; moment error over bound median 0.033, largest 0.251
+  seed 6: energy gap negative in 0 pairs; the moment error at the same device rotation within the bound that follows from the gap in 448 of 448; bound median 3.9; moment error over bound median 0.031, largest 0.264
+  seed 7: energy gap negative in 0 pairs; the moment error at the same device rotation within the bound that follows from the gap in 448 of 448; bound median 4.5; moment error over bound median 0.035, largest 0.266
+
+11. The sample's members and their reference solutions (from the manifest and the ledger)
+  nodes 8413 to 8851, unknowns 25259 to 26573; rotation of the measuring ring at the last level 0.00998 to 0.01243 rad, median 0.01116
+  reference solves of the 64 members: sum 10682 s of one process, median 165 s a member; largest unconstrained residual over the labels 1.16e-09

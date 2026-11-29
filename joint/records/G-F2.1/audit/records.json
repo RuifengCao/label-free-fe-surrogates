@@ -1,0 +1,247 @@
+{
+ "what": "gate G-F2.1: consistency of the returned records (audit/f21_records.py)",
+ "stamp_commit_utc": "2026-11-25 17:31:47",
+ "checks": [
+  {
+   "check": "kept copy: the files of return/ are those of return_files.sha256, each with its hash",
+   "ok": true,
+   "detail": "80 files, 80 listed, 0 differing"
+  },
+  {
+   "check": "queue: outcome complete, no failed or blocked step, no error",
+   "ok": true,
+   "detail": "outcome complete, failed [], error None"
+  },
+  {
+   "check": "queue: the steps of its record are the task file's, in their order, and all are done",
+   "ok": true,
+   "detail": "17 steps; states ['done', 'done in an earlier session']"
+  },
+  {
+   "check": "queue: the code archive of its record is the task file's",
+   "ok": true,
+   "detail": "975ef10787d5a1171f726fb4e09ef8966300a114fee4cce791c685da4da20e7c"
+  },
+  {
+   "check": "task file: every command names the stamped configuration hash",
+   "ok": true,
+   "detail": "20 commands with the hash"
+  },
+  {
+   "check": "task file: every start of a step in the logs is the task file's command for that step",
+   "ok": true,
+   "detail": "19 starts in the logs; steps that differ []"
+  },
+  {
+   "check": "task file: the trainings one after another, every training before the first prediction on the sample",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "sessions: four, with the same library versions, each on a GPU model that the task accepts",
+   "ok": true,
+   "detail": "4 sessions; versions ['{\"numpy\": \"2.4.6\", \"python\": \"3.13.16\", \"scipy\": \"1.16.3\", \"torch\": \"2.14.1+cu130\"}']; GPUs ['NVIDIA RTX PRO 6000 Blackwell Server Edition', 'NVIDIA RTX PRO 6000 Blackwell Server Edition', 'NVIDIA A100-SXM4-80GB', 'NVIDIA RTX PRO 6000 Blackwell Server Edition']"
+  },
+  {
+   "check": "configuration hash of the verdict is the one in the stamped pre-specification",
+   "ok": true,
+   "detail": "c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848"
+  },
+  {
+   "check": "the returned configuration file has that hash",
+   "ok": true,
+   "detail": "c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848"
+  },
+  {
+   "check": "the sample's record names that configuration",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "code hashes recorded by the verdict step equal the stamped list",
+   "ok": true,
+   "detail": "48 files in the verdict, 48 in the stamped list"
+  },
+  {
+   "check": "first command on the host: stamped code yes, the stamped configuration hash, the 48 hashes of the list",
+   "ok": true,
+   "detail": "48 hashes printed"
+  },
+  {
+   "check": "first command on the host: PARDISO, and the library versions that the verdict step recorded",
+   "ok": true,
+   "detail": "{\"mkl\": \"2026.2.1\", \"numpy\": \"2.4.6\", \"pypardiso\": \"0.4.7\", \"python\": \"3.13.16\", \"scipy\": \"1.16.3\", \"torch\": \"2.14.1+cu130\"}"
+  },
+  {
+   "check": "code hashes recorded by each of the six training cycles equal the stamped list or the configuration's pins",
+   "ok": true,
+   "detail": "84 hashes recorded, differing []"
+  },
+  {
+   "check": "verdict read this sample evaluation file (SHA-256)",
+   "ok": true,
+   "detail": "0ee80ed5e709d9508410dccc53f340765250a0af0fb716e71b47c11318a6212e"
+  },
+  {
+   "check": "verdict read this development evaluation file (SHA-256)",
+   "ok": true,
+   "detail": "3cb1dcd253c5608017c280c40f8ffc3cccfc694a5dbae4632adcb55dad2a81fa"
+  },
+  {
+   "check": "sample evaluation read this manifest and this ledger",
+   "ok": true,
+   "detail": "manifest ff9d909ebd05, ledger fc02ba9fd8db"
+  },
+  {
+   "check": "development evaluation read this manifest and this ledger",
+   "ok": true,
+   "detail": "manifest d7f64acb4747, ledger a3ce6fe4169f"
+  },
+  {
+   "check": "verdict's record of the evaluations' inputs equals the evaluations' own",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "linear solver PARDISO in both evaluations, in the configuration and in every label of both ledgers",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "sample: seed 20261125, 64 members, drawn under this configuration",
+   "ok": true,
+   "detail": "seed 20261125, members 64, written 2026-11-25T18:49:39+0000"
+  },
+  {
+   "check": "sample: every preload on target, every label converged at the seven levels",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "sample: the evaluation's members are the manifest's",
+   "ok": true,
+   "detail": "64 members"
+  },
+  {
+   "check": "sample: seven levels a member, every row there, no member that the reference code could not take",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "sample: no row with a note of a failed solve or a failed evaluation, in either reading",
+   "ok": true,
+   "detail": "0 rows with a note"
+  },
+  {
+   "check": "order: the sample was drawn after the stamp's commit and before the first training started",
+   "ok": true,
+   "detail": "commit 2026-11-25 17:31:47, sample 2026-11-25 18:49:39, first training 2026-11-25 19:01:32"
+  },
+  {
+   "check": "order: the first session started after the stamp's commit",
+   "ok": true,
+   "detail": "2026-11-25 18:28:08"
+  },
+  {
+   "check": "order: every training had ended before the first prediction on the sample started",
+   "ok": true,
+   "detail": "last training ended 2026-11-28 00:02:38, first prediction 2026-11-28 00:02:42"
+  },
+  {
+   "check": "order: the sample was evaluated once, after the last seed's predictions were written",
+   "ok": true,
+   "detail": "predictions written 2026-11-28 00:22:30, evaluation started 2026-11-28 09:28:32"
+  },
+  {
+   "check": "seed 5: both cycles finished with this seed and the pinned configurations",
+   "ok": true,
+   "detail": "first 51200 steps, second 25600 steps"
+  },
+  {
+   "check": "seed 5: the second cycle started from the first cycle's final state",
+   "ok": true,
+   "detail": "160f261d63b3076b"
+  },
+  {
+   "check": "seed 5: the evaluation read the prediction files that the predictions' record names",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "seed 5: the returned condense.json is the one the predictions' record names",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "seed 5: the verdict's run record agrees with the returned histories",
+   "ok": true,
+   "detail": "resumes [] and []"
+  },
+  {
+   "check": "seed 5: every loss value finite",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "seed 6: both cycles finished with this seed and the pinned configurations",
+   "ok": true,
+   "detail": "first 51200 steps, second 25600 steps"
+  },
+  {
+   "check": "seed 6: the second cycle started from the first cycle's final state",
+   "ok": true,
+   "detail": "a189f0c3d30c0908"
+  },
+  {
+   "check": "seed 6: the evaluation read the prediction files that the predictions' record names",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "seed 6: the returned condense.json is the one the predictions' record names",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "seed 6: the verdict's run record agrees with the returned histories",
+   "ok": true,
+   "detail": "resumes [200] and []"
+  },
+  {
+   "check": "seed 6: every loss value finite",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "seed 7: both cycles finished with this seed and the pinned configurations",
+   "ok": true,
+   "detail": "first 51200 steps, second 25600 steps"
+  },
+  {
+   "check": "seed 7: the second cycle started from the first cycle's final state",
+   "ok": true,
+   "detail": "450f1003172c3377"
+  },
+  {
+   "check": "seed 7: the evaluation read the prediction files that the predictions' record names",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "seed 7: the returned condense.json is the one the predictions' record names",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "check": "seed 7: the verdict's run record agrees with the returned histories",
+   "ok": true,
+   "detail": "resumes [] and [15]"
+  },
+  {
+   "check": "seed 7: every loss value finite",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "failed": 0
+}

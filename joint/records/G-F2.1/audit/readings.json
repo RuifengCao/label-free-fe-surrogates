@@ -1,0 +1,126 @@
+{
+ "what": "gate G-F2.1: the readings of the predicted fields in the prediction step's record against the evaluation's rows (audit/f21_readings.py)",
+ "agreement_is_read_at": {
+  "relative, for the readings, the level's rotation and the energy": 2e-06,
+  "absolute, for the judged value": 2e-06
+ },
+ "keys": {
+  "5|raw": {
+   "pairs": 448,
+   "pairs_that_disagree": 0,
+   "pairs_with_the_same_end_rotation_to_the_last_bit": 448,
+   "largest_relative_difference": {
+    "theta": 0.0,
+    "M": 1.4788970414958413e-07,
+    "ThetaD": 1.3120381558984207e-07,
+    "Theta": 6.854758594077026e-08,
+    "Pi": 2.3805695836820462e-07
+   },
+   "largest_abs_difference_of_the_judged_value": 2.120628099788746e-07,
+   "condense_sha256_in_the_predictions_record": "9bdb37bc5da26ca0a15573d1c0f8a7dddc5eb8e5cddb0515ee5ce92baa18d8b7"
+  },
+  "5|condensed": {
+   "pairs": 448,
+   "pairs_that_disagree": 0,
+   "pairs_with_the_same_end_rotation_to_the_last_bit": 448,
+   "largest_relative_difference": {
+    "theta": 0.0,
+    "M": 1.5304777212232779e-07,
+    "ThetaD": 1.2567460228041227e-07,
+    "Theta": 6.854758594077026e-08,
+    "Pi": 2.6474554570832254e-07
+   },
+   "largest_abs_difference_of_the_judged_value": 2.0266160349891038e-07,
+   "condense_sha256_in_the_predictions_record": "9bdb37bc5da26ca0a15573d1c0f8a7dddc5eb8e5cddb0515ee5ce92baa18d8b7"
+  },
+  "6|raw": {
+   "pairs": 448,
+   "pairs_that_disagree": 0,
+   "pairs_with_the_same_end_rotation_to_the_last_bit": 448,
+   "largest_relative_difference": {
+    "theta": 0.0,
+    "M": 1.4990040586582154e-07,
+    "ThetaD": 1.4139240200883307e-07,
+    "Theta": 6.854758594077026e-08,
+    "Pi": 2.1900740643232552e-07
+   },
+   "largest_abs_difference_of_the_judged_value": 1.9058839773045122e-07,
+   "condense_sha256_in_the_predictions_record": "b3b0b4b0fb3c761173dbd363cd292fd3a78447354cd9c238679c52329c506198"
+  },
+  "6|condensed": {
+   "pairs": 448,
+   "pairs_that_disagree": 0,
+   "pairs_with_the_same_end_rotation_to_the_last_bit": 448,
+   "largest_relative_difference": {
+    "theta": 0.0,
+    "M": 1.5561436117472738e-07,
+    "ThetaD": 1.3603157045238845e-07,
+    "Theta": 6.854758594077026e-08,
+    "Pi": 2.1042379017011115e-07
+   },
+   "largest_abs_difference_of_the_judged_value": 2.2515146702595246e-07,
+   "condense_sha256_in_the_predictions_record": "b3b0b4b0fb3c761173dbd363cd292fd3a78447354cd9c238679c52329c506198"
+  },
+  "7|raw": {
+   "pairs": 448,
+   "pairs_that_disagree": 0,
+   "pairs_with_the_same_end_rotation_to_the_last_bit": 448,
+   "largest_relative_difference": {
+    "theta": 0.0,
+    "M": 1.806744991394993e-07,
+    "ThetaD": 1.4271020987166594e-07,
+    "Theta": 6.854758594077026e-08,
+    "Pi": 1.9981683818670604e-07
+   },
+   "largest_abs_difference_of_the_judged_value": 1.8804444179565394e-07,
+   "condense_sha256_in_the_predictions_record": "8a6fb13418d8ea8249bef5e91f9bfd3e4daa487b9ac02912ec35c2eb2be6ec84"
+  },
+  "7|condensed": {
+   "pairs": 448,
+   "pairs_that_disagree": 0,
+   "pairs_with_the_same_end_rotation_to_the_last_bit": 448,
+   "largest_relative_difference": {
+    "theta": 0.0,
+    "M": 1.6483158793434427e-07,
+    "ThetaD": 1.4271020987166594e-07,
+    "Theta": 6.854758594077026e-08,
+    "Pi": 2.2643810904110495e-07
+   },
+   "largest_abs_difference_of_the_judged_value": 2.099036886527017e-07,
+   "condense_sha256_in_the_predictions_record": "8a6fb13418d8ea8249bef5e91f9bfd3e4daa487b9ac02912ec35c2eb2be6ec84"
+  }
+ },
+ "statistics_from_the_prediction_step's_readings": {
+  "5": {
+   "median": 0.008372456984190979,
+   "p90": 0.019219846333670135,
+   "max": 0.058682117735638695,
+   "median_of_the_rows": 0.008372434655725458,
+   "p90_of_the_rows": 0.01921983933521161,
+   "max_of_the_rows": 0.058682110988293124
+  },
+  "6": {
+   "median": 0.008004646710116914,
+   "p90": 0.016320654301488394,
+   "max": 0.06902367053319769,
+   "median_of_the_rows": 0.008004702122525575,
+   "p90_of_the_rows": 0.01632062011461677,
+   "max_of_the_rows": 0.06902364439895203
+  },
+  "7": {
+   "median": 0.009343689080018813,
+   "p90": 0.019689340724245667,
+   "max": 0.06987898348113997,
+   "median_of_the_rows": 0.009343690599839971,
+   "p90_of_the_rows": 0.019689332217268832,
+   "max_of_the_rows": 0.06987897837783796
+  }
+ },
+ "across_seeds": {
+  "median": 0.008372456984190979,
+  "p90": 0.019219846333670135,
+  "median_of_the_rows": 0.008372434655725458,
+  "p90_of_the_rows": 0.01921983933521161
+ },
+ "every_pair_agrees": true
+}

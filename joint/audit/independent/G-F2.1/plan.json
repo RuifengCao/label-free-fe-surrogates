@@ -1,0 +1,5 @@
+{"gate_0042": [[5,"condensed",4,true],[6,"condensed",6,true],[6,"raw",3,false],[7,"raw",6,false]],
+ "gate_0003": [[5,"condensed",6,true],[6,"condensed",6,true],[7,"condensed",6,true],[6,"raw",6,false],[7,"raw",6,false],[5,"raw",6,false]],
+ "gate_0017": [[5,"condensed",3,true],[7,"condensed",2,true],[5,"raw",3,false]],
+ "gate_0021": [[5,"condensed",5,true],[7,"raw",6,false],[7,"condensed",6,false]],
+ "gate_0051": [[7,"raw",6,false],[5,"raw",5,false],[7,"condensed",6,true]]}

@@ -1,0 +1,37 @@
+{
+ "what": "gate G-F2.1: the sample drawn again from its seed (audit/f21_redraw_sample.py)",
+ "seed": 20261125,
+ "members": 64,
+ "draws": 64,
+ "parameters": 320,
+ "seed_number_and_prefix_are_the_returned_configuration's": true,
+ "largest_abs_difference_from_the_manifest": 0.0,
+ "members_of_the_manifest": 64,
+ "names_equal": true,
+ "draw_sha256": "325209a917c09fda3d71d6e853dcc52a78f0811602283cfdb4c3f062bb08cbab",
+ "draw_sha256_recorded_on_the_host": "325209a917c09fda3d71d6e853dcc52a78f0811602283cfdb4c3f062bb08cbab",
+ "family_ranges": {
+  "tp": [
+   10.0,
+   25.0
+  ],
+  "e1": [
+   55.0,
+   75.0
+  ],
+  "e2": [
+   55.0,
+   75.0
+  ],
+  "fy": [
+   345.0,
+   460.0
+  ],
+  "Np": [
+   60.0,
+   130.0
+  ]
+ },
+ "family_code_sha256": "20b2631e1729112d616da07fe5a1e98bec6a2a3901c1058a363d4ee324e1a6dd",
+ "the_manifest_is_the_draw_of_the_seed": true
+}

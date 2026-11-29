@@ -1,0 +1,110 @@
+{
+ "gate": "G-F2.1",
+ "judged": {
+  "across_seeds": "median",
+  "lines": {
+   "median": 0.05,
+   "p90": 0.1
+  },
+  "missing": "FAIL if a cycle of a seed stopped on a non-finite value or its predictions on the sample are not finite; INCOMPLETE while a training, a prediction or an evaluation is missing",
+  "not_finite": "a pair whose evaluation fails or whose value is not finite counts as infinite",
+  "over": "the pairs (member, level) of the sample",
+  "per_seed": [
+   "median",
+   "p90"
+  ],
+  "quantity": "abs_curveD_err",
+  "reading": "condensed",
+  "what": "the moment over the reference moment at the same rotation of the measuring ring, minus one, in absolute value (f2/evaluate.py: curveD_err, to first order in that rotation)"
+ },
+ "recipe": {
+  "data_sha256": "e46121c6a55482296dcd2a0e3ec62b1e63ec364cad7d9fea206e78df1615b71e",
+  "first": {
+   "config_sha256": "de8f4d173097aec0aec9bffac24efadabb75229acdf9c9f40055845dc4ca6a07",
+   "preset": "fam128_bending_e400",
+   "starts_from": "new networks"
+  },
+  "mesh": null,
+  "only": null,
+  "second": {
+   "config_sha256": "be9a2235e691cb724e7a83b6a9292e057dfba4d4e1cbf04e2e86e5713459d951",
+   "extra_data_sha256": "72450ee831153ebc6c717e05469fd07c4e7029b3dcbf02b2329a069ba980d476",
+   "preset": "fam128_bending_more_ux",
+   "starts_from": "the weights of the same seed's finished first cycle; a new optimiser and schedule"
+  },
+  "seeds": [
+   5,
+   6,
+   7
+  ],
+  "training_seeds_kept_from_the_gate": [
+   0,
+   1,
+   2,
+   90,
+   91,
+   92,
+   93
+  ]
+ },
+ "reference": {
+  "linear_solver": "pardiso"
+ },
+ "reported": {
+  "also": [
+   "each seed",
+   "each level",
+   "the worst members",
+   "the development's 31 members"
+  ],
+  "exact": {
+   "quantity": "curveD_exact_err",
+   "readings": [
+    "condensed"
+   ],
+   "signed": "curveD_err",
+   "what": "the judged error with the reference solved at the predicted rotation of the measuring ring itself (f2/evaluate.py: curveD_exact_err) in the place of the first-order value; for the judged reading; the statistics of the judged quantity and the differences between the two"
+  },
+  "quantities": [
+   "abs_curve_err",
+   "abs_M_err",
+   "ThetaD_err",
+   "gap"
+  ],
+  "readings": [
+   "raw"
+  ],
+  "thin_band": {
+   "at_most": 12.5,
+   "parameter": "tp"
+  }
+ },
+ "repository_code": {
+  "src/fejepa/__init__.py": "6b4a69dde91fbd83c5c16707a00e4c9e6a2e02647aca1d3132b313e4b20f9fdc",
+  "src/fejepa/models/__init__.py": "88d852286c71e468491b7d0b34cec2c467bd4c96724a26ca8ebcc6b8f92306e4",
+  "src/fejepa/models/features.py": "0af43e0a87fda6bc177e9b446a720ac11e3e116bc29e445446edf846162c208d",
+  "src/fejepa/models/fejepa.py": "3263988641477cfab564c5c622f8cf3406d98e45078134da8c6905d4b410b847",
+  "src/fejepa/train/__init__.py": "88d852286c71e468491b7d0b34cec2c467bd4c96724a26ca8ebcc6b8f92306e4",
+  "src/fejepa/train/schedule.py": "d53b55877c65efc37ee0a3877362451d8227ef84f581df64138ac1b469bd57c5"
+ },
+ "sample": {
+  "drawn": "uniformly over the family's ranges, as the development's held-out members (f2.family.sample)",
+  "family_seeds_used_before_stamp": [
+   11,
+   12,
+   20260102,
+   20260103,
+   20261120,
+   20261121,
+   20261124,
+   20261127
+  ],
+  "levels": "the evaluation levels of the run configurations (seven fractions of the member's device range)",
+  "n": 64,
+  "not_after": null,
+  "not_before": 20261125,
+  "prefix": "gate",
+  "seed": 20261125,
+  "seed_rule": "the day of the stamp in UTC as the integer YYYYMMDD (f21/stamp_day.py), or, if that day is among the seeds used before the stamp, the first later day that is not"
+ }
+}

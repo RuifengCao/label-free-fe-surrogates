@@ -1,0 +1,34 @@
+=== 2026-11-25 18:48:12 session 1: generate --what thin --data data_thin --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers 24
+trainx_0020 39.2 s preload ok
+trainx_0008 39.5 s preload ok
+trainx_0004 40.0 s preload ok
+trainx_0002 40.1 s preload ok
+trainx_0001 40.7 s preload ok
+trainx_0009 41.5 s preload ok
+trainx_0022 41.7 s preload ok
+trainx_0016 41.8 s preload ok
+trainx_0015 42.0 s preload ok
+trainx_0007 42.0 s preload ok
+trainx_0021 42.1 s preload ok
+trainx_0010 42.3 s preload ok
+trainx_0017 42.4 s preload ok
+trainx_0000 42.6 s preload ok
+trainx_0014 43.1 s preload ok
+trainx_0023 43.6 s preload ok
+trainx_0005 43.7 s preload ok
+trainx_0012 43.8 s preload ok
+trainx_0003 44.1 s preload ok
+trainx_0011 44.1 s preload ok
+trainx_0013 44.3 s preload ok
+trainx_0019 44.9 s preload ok
+trainx_0006 45.5 s preload ok
+trainx_0018 47.6 s preload ok
+trainx_0024 38.2 s preload ok
+trainx_0030 36.7 s preload ok
+trainx_0027 38.5 s preload ok
+trainx_0028 39.5 s preload ok
+trainx_0025 41.8 s preload ok
+trainx_0031 41.0 s preload ok
+trainx_0029 41.6 s preload ok
+trainx_0026 46.6 s preload ok
+data_thin/manifest.json

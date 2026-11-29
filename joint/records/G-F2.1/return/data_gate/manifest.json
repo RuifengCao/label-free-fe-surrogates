@@ -1,0 +1,1158 @@
+{
+ "config_sha256": "d5e2f1cef947442bb12d349b12dbf01a629b6ec6c9df79461d06025e78edf9fd",
+ "n": 64,
+ "instances": [
+  {
+   "id": "gate_0000",
+   "split": "eval",
+   "params": {
+    "tp": 15.325257744733557,
+    "e1": 55.74364178874204,
+    "e2": 61.18979396236941,
+    "fy": 423.85236317770693,
+    "Np": 76.10929845177085
+   },
+   "file": "inst/gate_0000.npz",
+   "sha256": "2ea5931703e9da4d9860f3bfa6ec2c1632a1925df94bec259453057bde4d5466",
+   "pre_sha256": "cc3b1e7fc6b3f54d1e7e9b7bd4f230f4ed374be3c853ffbddcc3be2e1168cf0e",
+   "nodes": 8413,
+   "unknowns": 25259,
+   "Theta_max": 0.047493249638197885,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0001",
+   "split": "eval",
+   "params": {
+    "tp": 10.17544803861748,
+    "e1": 65.00410346959322,
+    "e2": 70.70569661687702,
+    "fy": 434.74287833752084,
+    "Np": 71.93914648696122
+   },
+   "file": "inst/gate_0001.npz",
+   "sha256": "273dd4de1893be4e9eaadd72376db7d5d8bfa983bdf134039f6b9ad41ef8d5e5",
+   "pre_sha256": "5d649e446c4d2aecbd66b0256bcecc78f2db4f81ec2f75df895d80ecc438eefa",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.029273540731241394,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0002",
+   "split": "eval",
+   "params": {
+    "tp": 10.387969825327097,
+    "e1": 70.83801760563793,
+    "e2": 70.68975694509749,
+    "fy": 354.17268144622534,
+    "Np": 99.20444068311579
+   },
+   "file": "inst/gate_0002.npz",
+   "sha256": "0015cfc637ad88596539311d574681c6c3d0cd062f0f3c9d722fbe11e322406a",
+   "pre_sha256": "a63d3c798bf441c29b0823ec176ca7840bd4eb20ee2fba64d14dc54600f72c06",
+   "nodes": 8851,
+   "unknowns": 26573,
+   "Theta_max": 0.026054166176825162,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0003",
+   "split": "eval",
+   "params": {
+    "tp": 10.130143880198696,
+    "e1": 70.17590522903456,
+    "e2": 57.19795699830003,
+    "fy": 350.36072030235755,
+    "Np": 83.19088809124533
+   },
+   "file": "inst/gate_0003.npz",
+   "sha256": "293d4119510ccde2edd92deba092a7476130d2a25748146007a562665b8c36f7",
+   "pre_sha256": "cbe77d64ce83f6d4f4b5af6fee66e99e95036b8f1460b62f8d6b1f96806ed130",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.024796606514466447,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0004",
+   "split": "eval",
+   "params": {
+    "tp": 24.78987250482185,
+    "e1": 71.22420788321641,
+    "e2": 61.665143407328685,
+    "fy": 396.84510490520347,
+    "Np": 87.42840379308652
+   },
+   "file": "inst/gate_0004.npz",
+   "sha256": "5893897a25626dd9eaece054748531ab80251c5cc5eeba961daab127f7832d0a",
+   "pre_sha256": "fb41f20b311980d5f18fd1952025483b94d0784fd79db2352beb14475075112f",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.06042715627545753,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0005",
+   "split": "eval",
+   "params": {
+    "tp": 19.607670843207067,
+    "e1": 62.3787515314025,
+    "e2": 71.26301505918089,
+    "fy": 377.55896278861377,
+    "Np": 118.62862322369209
+   },
+   "file": "inst/gate_0005.npz",
+   "sha256": "0b8c5444257659325dc764e970b3fa91e89eceb35f804bfa1e1f5b3656e09380",
+   "pre_sha256": "3963aa3e5bb87d2c0ae10844eccbd2d41de0a30d2ba8d65aff083835bd2e7f96",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.05451840050728046,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0006",
+   "split": "eval",
+   "params": {
+    "tp": 17.162122035978925,
+    "e1": 56.694232400031396,
+    "e2": 68.4123572563449,
+    "fy": 375.54284810531635,
+    "Np": 82.60155643541404
+   },
+   "file": "inst/gate_0006.npz",
+   "sha256": "493a7063306ad8053d330b88bb5addd9ca25e3b7cf36edc15d62679c97d8e95e",
+   "pre_sha256": "a8b72658b7a3f74a35f73fc9e75f8df5a4c652a15c161ed467f00a66f3b54134",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.050466658935488753,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0007",
+   "split": "eval",
+   "params": {
+    "tp": 17.007286613430626,
+    "e1": 66.65837083730584,
+    "e2": 74.1456255417001,
+    "fy": 412.7169625266769,
+    "Np": 118.16752492211202
+   },
+   "file": "inst/gate_0007.npz",
+   "sha256": "56d2ae5857310896c20f92821a37245d537fcdc5b23cf4447e0d3d346a1592dd",
+   "pre_sha256": "469fd9c5623cc033e6cdbd91399a120d254f2877d6eb9a04dec602db5a8ccc91",
+   "nodes": 8851,
+   "unknowns": 26573,
+   "Theta_max": 0.04855722514209432,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0008",
+   "split": "eval",
+   "params": {
+    "tp": 23.52428773107905,
+    "e1": 59.153422598498295,
+    "e2": 59.63308590784804,
+    "fy": 430.8809419245739,
+    "Np": 94.54266795062154
+   },
+   "file": "inst/gate_0008.npz",
+   "sha256": "7fd0ec41f6a1f8ebe4352a0e804e0b983e77bf5a1d79f1108ed8b6998eb38a27",
+   "pre_sha256": "6f579f22376b3e92928d521201f3f73bb018106939069b7f91cdc7803be6a4ba",
+   "nodes": 8413,
+   "unknowns": 25259,
+   "Theta_max": 0.06231338237002178,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0009",
+   "split": "eval",
+   "params": {
+    "tp": 18.073904508709102,
+    "e1": 62.96887165419648,
+    "e2": 71.98527307802172,
+    "fy": 413.8196333247412,
+    "Np": 69.09902190794519
+   },
+   "file": "inst/gate_0009.npz",
+   "sha256": "32710b3151230d94fb65fd817159813d4dbf09b33d06f3cb6d9e1afdff50e38d",
+   "pre_sha256": "83ef4ee2763f79767a4682b58e641bb0e4fe3915e47f99ad62206e809ff696b1",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.052666606940325586,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0010",
+   "split": "eval",
+   "params": {
+    "tp": 13.691918922728545,
+    "e1": 67.06331097399976,
+    "e2": 73.84812771006098,
+    "fy": 405.52065507457195,
+    "Np": 100.91306486800087
+   },
+   "file": "inst/gate_0010.npz",
+   "sha256": "d3118d384c2af747c1f667d4e7a6fc9a1b9321fa58c9df352e95bc0b0696e39a",
+   "pre_sha256": "c42bced9d301db0e52e14e4da785a5e19cb68d95d0bc0592128164a6489c4ba0",
+   "nodes": 8851,
+   "unknowns": 26573,
+   "Theta_max": 0.038184520359256374,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0011",
+   "split": "eval",
+   "params": {
+    "tp": 16.20154398535707,
+    "e1": 55.25222711194149,
+    "e2": 62.96841702045946,
+    "fy": 434.826739871869,
+    "Np": 76.85859209600638
+   },
+   "file": "inst/gate_0011.npz",
+   "sha256": "8d05a54da99cbd9098147852484cc20c546391d115368251c06fe5bc3384cb84",
+   "pre_sha256": "cb02a8328611e62e0db459d2fc830639de6c7be40f453cc88231eb5b6365d371",
+   "nodes": 8413,
+   "unknowns": 25259,
+   "Theta_max": 0.051081535713465784,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0012",
+   "split": "eval",
+   "params": {
+    "tp": 20.283512829818363,
+    "e1": 64.90805098806909,
+    "e2": 69.52445962591489,
+    "fy": 413.0658406586102,
+    "Np": 75.26211145733795
+   },
+   "file": "inst/gate_0012.npz",
+   "sha256": "6b7968817d05afb719f7b75e44f19506b183b0a9f205231b6409ca9182e5fcf2",
+   "pre_sha256": "4e77e09b3059c46bef280b23cba919e2e578b8dafa0168c2e99e2369c9116f0a",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.05659741892134601,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0013",
+   "split": "eval",
+   "params": {
+    "tp": 13.794118409815939,
+    "e1": 62.10558756413073,
+    "e2": 72.05128556744872,
+    "fy": 356.8002662493964,
+    "Np": 64.49883155651202
+   },
+   "file": "inst/gate_0013.npz",
+   "sha256": "4d2abc699f6cf49b6546452565c77e7b79d4f43ef5b068027ad6892ab8cb966b",
+   "pre_sha256": "853437de3358fbb6bda21354074c4d35685d6c5dc96e620b802824df44c608a8",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.037586307513264514,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0014",
+   "split": "eval",
+   "params": {
+    "tp": 17.09530049703742,
+    "e1": 68.26904452899689,
+    "e2": 70.80573930504282,
+    "fy": 410.4286250347002,
+    "Np": 107.0604372922819
+   },
+   "file": "inst/gate_0014.npz",
+   "sha256": "c83f50e257f0f3d90f5e9b345a822ad20f9aa660f2d96b158f0c94b6574fab88",
+   "pre_sha256": "ee52688f206836ed7cfc1255d54ac894c0ed6dac841d147f33d51a7c05285fb9",
+   "nodes": 8851,
+   "unknowns": 26573,
+   "Theta_max": 0.0477731244476431,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0015",
+   "split": "eval",
+   "params": {
+    "tp": 17.149504790937037,
+    "e1": 69.16899635588456,
+    "e2": 65.4713718825234,
+    "fy": 450.462530260101,
+    "Np": 112.0961329426675
+   },
+   "file": "inst/gate_0015.npz",
+   "sha256": "6e50c346596a1a1fee591c2b77c6e7f8d90852a1d3b026a0ea974b4cea02c8bc",
+   "pre_sha256": "180d99f422303f69e0178b64f93aec6f3d121d4682a772f2c38b7d149acc43cd",
+   "nodes": 8851,
+   "unknowns": 26573,
+   "Theta_max": 0.049139137082656256,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0016",
+   "split": "eval",
+   "params": {
+    "tp": 24.87394346507631,
+    "e1": 61.610374597017625,
+    "e2": 56.44054792175279,
+    "fy": 453.64169274460687,
+    "Np": 65.62409111345463
+   },
+   "file": "inst/gate_0016.npz",
+   "sha256": "bc9038873a3ba010a0ec711e59bb8f66318ae36d35513c9c636d69bbb8cb0426",
+   "pre_sha256": "7db05634553bf6cbb0933b2cb13f402112a50baa9312cf07ee20f5fb517c23c4",
+   "nodes": 8413,
+   "unknowns": 25259,
+   "Theta_max": 0.06319220163261095,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0017",
+   "split": "eval",
+   "params": {
+    "tp": 13.90970175337077,
+    "e1": 67.67228280445643,
+    "e2": 70.69763719652516,
+    "fy": 448.2044265962344,
+    "Np": 70.40668518227741
+   },
+   "file": "inst/gate_0017.npz",
+   "sha256": "cadd1cb09605beee814f1d532b6edba501e7effa046b4287791cb1e1e644b8ab",
+   "pre_sha256": "cedebd0c9e60274b786239d5f39d4c9693102eb209078de880ebc8e38c1593df",
+   "nodes": 8851,
+   "unknowns": 26573,
+   "Theta_max": 0.04037695779531591,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0018",
+   "split": "eval",
+   "params": {
+    "tp": 14.53732399701411,
+    "e1": 70.6481257386723,
+    "e2": 67.32948282562955,
+    "fy": 398.48589010364856,
+    "Np": 98.45429323242232
+   },
+   "file": "inst/gate_0018.npz",
+   "sha256": "fea1b8e99a6e8da8b96d35c005737bfaf2a23fc729f890899beb30db54804760",
+   "pre_sha256": "8c532180b03333d0ce2c1e39b1a4ee29f40e289461e98e8988cc7584e3f87a61",
+   "nodes": 8851,
+   "unknowns": 26573,
+   "Theta_max": 0.03864876495108177,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0019",
+   "split": "eval",
+   "params": {
+    "tp": 18.06337959423974,
+    "e1": 66.72217114682017,
+    "e2": 57.05514147077751,
+    "fy": 452.6845528890261,
+    "Np": 81.52362636600125
+   },
+   "file": "inst/gate_0019.npz",
+   "sha256": "51d32b6195f9cd9ea0c92e316718a005c4306ac3e4aa0ff1271b1a24a459e8e9",
+   "pre_sha256": "984a512b5dedafc37ea7b4402c19fa3e1c46ab320035de3923dc74eb661834fc",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.051685523867585056,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0020",
+   "split": "eval",
+   "params": {
+    "tp": 13.198545656436254,
+    "e1": 58.89931796359749,
+    "e2": 67.96457468130396,
+    "fy": 424.50011848327966,
+    "Np": 128.88975095912764
+   },
+   "file": "inst/gate_0020.npz",
+   "sha256": "e6c3a51922f6ab0f812293e9a5da915911eda36373c43611ff53ff475b0bbdc7",
+   "pre_sha256": "a80426f99a814e3d17264340c9b3f16c4d0054cc7c36b45511fe9463d614e436",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.03998727125093785,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0021",
+   "split": "eval",
+   "params": {
+    "tp": 12.068927956142042,
+    "e1": 74.06134303997504,
+    "e2": 66.25714807320075,
+    "fy": 356.8097257696641,
+    "Np": 63.237863375915914
+   },
+   "file": "inst/gate_0021.npz",
+   "sha256": "d2b55b0b7e941a09b195a9575ad10a699f9229f06579c2f7f46ad9340ab24fe2",
+   "pre_sha256": "91ce253f5b842050d2413d933a5b0cc1a084a66717f39ad0b55e176f06bda653",
+   "nodes": 8851,
+   "unknowns": 26573,
+   "Theta_max": 0.02926499950572033,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0022",
+   "split": "eval",
+   "params": {
+    "tp": 12.577515457790746,
+    "e1": 58.95267113047944,
+    "e2": 69.55695229307567,
+    "fy": 425.7003859132199,
+    "Np": 105.88377623373121
+   },
+   "file": "inst/gate_0022.npz",
+   "sha256": "dcd30fc7d53053644eb3eca70f138cd6739a5bd712ddaa04eb30b7bf1f5be9d9",
+   "pre_sha256": "552ee1fd544c4b49a0504993dea02cf220bf6bb05fc8a3286b4649bdf4f7e67a",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.03812308198603137,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0023",
+   "split": "eval",
+   "params": {
+    "tp": 24.75564336996256,
+    "e1": 67.93047939088973,
+    "e2": 57.14347368709541,
+    "fy": 443.1731897211028,
+    "Np": 100.14616326857933
+   },
+   "file": "inst/gate_0023.npz",
+   "sha256": "ac7d9d1e15454b85b0b4d509b7a799911ecadfb58c55d0d02a495020e9a9d840",
+   "pre_sha256": "659d7c65e07a30a90566a6043002951b75a4102849f3e758188ce8670cce1f04",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.06199472179555446,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0024",
+   "split": "eval",
+   "params": {
+    "tp": 12.440926023009713,
+    "e1": 63.35683643011602,
+    "e2": 59.85623733629664,
+    "fy": 380.40190449827895,
+    "Np": 79.46428934498962
+   },
+   "file": "inst/gate_0024.npz",
+   "sha256": "6c0f1c48bc2a57efaaeedfda607f012b6ee5bc330c443cf24840b5eaeec90ad9",
+   "pre_sha256": "331484fe177ed4af39c7b3e40cbfdf9feb98bbe3198879581531c3c58f3e947d",
+   "nodes": 8413,
+   "unknowns": 25259,
+   "Theta_max": 0.03343496222226737,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0025",
+   "split": "eval",
+   "params": {
+    "tp": 16.30962525585903,
+    "e1": 56.26242659864505,
+    "e2": 68.54041625506005,
+    "fy": 383.9034786715832,
+    "Np": 114.69819367555925
+   },
+   "file": "inst/gate_0025.npz",
+   "sha256": "1041bb95ef42390309f40528d03169bb80176b15eb89166319111a192e276a6d",
+   "pre_sha256": "ba15d3a38dedb3c4dea19b332d2b6a15f466e42ad2233b16461f972a29050df1",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.04875740589876494,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0026",
+   "split": "eval",
+   "params": {
+    "tp": 19.626192302195737,
+    "e1": 74.5985800144739,
+    "e2": 74.51383577866618,
+    "fy": 457.1541512665781,
+    "Np": 107.28990367203845
+   },
+   "file": "inst/gate_0026.npz",
+   "sha256": "529b5747670bfce614d0a9c9aed9be5f51dc07b3ec9762582171331077ae4c64",
+   "pre_sha256": "24b87cb116b0c0203b071d0f2cb63bc855a1bccba4f28aaf1257d564d722d410",
+   "nodes": 8851,
+   "unknowns": 26573,
+   "Theta_max": 0.054547240460496374,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0027",
+   "split": "eval",
+   "params": {
+    "tp": 24.102459395128314,
+    "e1": 65.0757579390748,
+    "e2": 64.60352243478445,
+    "fy": 431.76952106690555,
+    "Np": 85.58284124154025
+   },
+   "file": "inst/gate_0027.npz",
+   "sha256": "782c2e3e4d4b07f0ae4c1a2aa62ced0c0a21095dc06041a8d5c0d4073ba697ca",
+   "pre_sha256": "487d95c986ec717ecae13a801a845ff7462de19968adda40bb720658b347db7d",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.062014091113966746,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0028",
+   "split": "eval",
+   "params": {
+    "tp": 14.906177100504962,
+    "e1": 70.82620041482878,
+    "e2": 59.126241097905506,
+    "fy": 345.1970790077527,
+    "Np": 104.68581136330985
+   },
+   "file": "inst/gate_0028.npz",
+   "sha256": "884becbc5a806677051ac9dccc94549626b5277d9348a47b0239b73e5da51bee",
+   "pre_sha256": "238a9a9d6cf1b00fa4499616abafaa2fb48744aef0bd6164a4cd7eda1b175769",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.03618123168604358,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0029",
+   "split": "eval",
+   "params": {
+    "tp": 20.479092201730495,
+    "e1": 68.67145230920823,
+    "e2": 62.898964776571816,
+    "fy": 400.6256395123183,
+    "Np": 74.56580529237158
+   },
+   "file": "inst/gate_0029.npz",
+   "sha256": "21c138a982d4c4cd14d162ef110b15af90245e17c71f2ac50716ebd5127bd4c0",
+   "pre_sha256": "a79ad30945c046885a8696b1affa22232ea2d41fbbc3cd6c1a0dec42dafb5cf1",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.0546282997496049,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0030",
+   "split": "eval",
+   "params": {
+    "tp": 21.333922841888107,
+    "e1": 55.13998652952987,
+    "e2": 74.439882449775,
+    "fy": 347.1393789860931,
+    "Np": 122.69763307653035
+   },
+   "file": "inst/gate_0030.npz",
+   "sha256": "c8115eec34214ba83f84324b736d1f637c262862469b9a69e01dec4d5368c96f",
+   "pre_sha256": "c1b0e668f57cbc092ae4fac7c9426222a0a228107bfd88c2395a2a8044632959",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.05894098481559426,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0031",
+   "split": "eval",
+   "params": {
+    "tp": 14.843172041373963,
+    "e1": 63.73126907905147,
+    "e2": 61.51044882353062,
+    "fy": 395.0180016766823,
+    "Np": 81.07101683376901
+   },
+   "file": "inst/gate_0031.npz",
+   "sha256": "6ce83b9e207aa9f29691811d15950bf7261744df814f55977f52ffddbe1246a5",
+   "pre_sha256": "a2f12efedbb6e3cbc777f300d9069b17f5503ea4eaa1208aa91237ec02f8e5c1",
+   "nodes": 8413,
+   "unknowns": 25259,
+   "Theta_max": 0.04120922255197049,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0032",
+   "split": "eval",
+   "params": {
+    "tp": 18.284437963898604,
+    "e1": 62.06565603016177,
+    "e2": 71.40860779242085,
+    "fy": 369.57612137289186,
+    "Np": 109.59118387217643
+   },
+   "file": "inst/gate_0032.npz",
+   "sha256": "c4cb28ea8b6070c4947eac1688335ce0e8a1bb149f41c4ca20251169e62e7f0b",
+   "pre_sha256": "3edcb6235b6746b25ad41a1b6dbb79f75e0533e6d734cf69e1d66e508cf35055",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.05108685394094252,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0033",
+   "split": "eval",
+   "params": {
+    "tp": 17.09111898200363,
+    "e1": 69.88839560882849,
+    "e2": 59.87331545561381,
+    "fy": 382.92756433130234,
+    "Np": 124.26025843517886
+   },
+   "file": "inst/gate_0033.npz",
+   "sha256": "e6050b4a0ae1c5ee8efea99b2e71dc885d7cbdd746af362fadaabf06878bcfb4",
+   "pre_sha256": "3071d31419b1ccb228103b105bddcdbf39d44bb58cacce0afe99d230a45601a3",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.044556295432433904,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0034",
+   "split": "eval",
+   "params": {
+    "tp": 21.619978776970292,
+    "e1": 60.53375801343342,
+    "e2": 66.92786400225036,
+    "fy": 456.9052447308697,
+    "Np": 74.94869462881776
+   },
+   "file": "inst/gate_0034.npz",
+   "sha256": "5dfe41c805c54ed7ee6edeb6ed6612834e5e67213ff9b8f47cac3b0b8b32a5f4",
+   "pre_sha256": "b8f2a92a56063428f34eb33a41eaa9048a5458e8ccdab902a2ac1ca082520551",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.061134226458393934,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0035",
+   "split": "eval",
+   "params": {
+    "tp": 19.20877419302081,
+    "e1": 62.26003631756588,
+    "e2": 70.86451930827153,
+    "fy": 380.5511037763821,
+    "Np": 96.69530686510595
+   },
+   "file": "inst/gate_0035.npz",
+   "sha256": "b65a3f7d039318a73fbcae8a4fe2d7786aa2c8a298d5a4f0368760f5dccb8865",
+   "pre_sha256": "d63a598be37af5a5516c4d967454cb81ff971ff5320a4b1f51fe87d1e450e11a",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.05380307388443013,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0036",
+   "split": "eval",
+   "params": {
+    "tp": 14.001265258933806,
+    "e1": 67.13083478573172,
+    "e2": 64.55234471801953,
+    "fy": 369.9690226866407,
+    "Np": 129.59034067468065
+   },
+   "file": "inst/gate_0036.npz",
+   "sha256": "a7322669b0278a60684d118ef4efb0c84ae906e0f8f93c5386c082715b33cda7",
+   "pre_sha256": "b756bc653cbe4f375e98fafb3fdb063c3ac0296bb2e8dfdd7959656257179d60",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.03659062519216768,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0037",
+   "split": "eval",
+   "params": {
+    "tp": 13.137889427475738,
+    "e1": 62.383853100064336,
+    "e2": 57.90604865303067,
+    "fy": 365.905127993609,
+    "Np": 66.0280618715069
+   },
+   "file": "inst/gate_0037.npz",
+   "sha256": "7aeee3065686d7ab05ca363739decb95febc7dc248a3b0a2f1b8a210c44da70a",
+   "pre_sha256": "0eb5b84b61f6e3449e507744b419a77ed9a69c8e868dbf89f334b388e48e2792",
+   "nodes": 8413,
+   "unknowns": 25259,
+   "Theta_max": 0.034886639342768894,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0038",
+   "split": "eval",
+   "params": {
+    "tp": 15.968460026618075,
+    "e1": 67.42765504210503,
+    "e2": 65.26747071597916,
+    "fy": 445.0330806051319,
+    "Np": 120.69094037105705
+   },
+   "file": "inst/gate_0038.npz",
+   "sha256": "81be3669f597e76e9da755d0143b2c7577564367be2eb89b3407985dc571cc56",
+   "pre_sha256": "70130c247f7989b6cca47fd2369aedc550ec90b8de15a565bc2a39b7c84f23bb",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.04611778469556438,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0039",
+   "split": "eval",
+   "params": {
+    "tp": 16.547160507012375,
+    "e1": 74.15964050701065,
+    "e2": 61.26120302485981,
+    "fy": 398.43430727578635,
+    "Np": 73.46087843915139
+   },
+   "file": "inst/gate_0039.npz",
+   "sha256": "712da33dfe133fd95784a74a32d302112dfb05d8d7f26ee86d1f22546cdd3130",
+   "pre_sha256": "a272f938ed77b7f19aadb375be45df47c056fedf74f5ea199cd3abdd369492a6",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.042603445986642466,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0040",
+   "split": "eval",
+   "params": {
+    "tp": 15.32204674064453,
+    "e1": 64.42154968644986,
+    "e2": 71.19390655618759,
+    "fy": 375.25003171487555,
+    "Np": 68.33252865437187
+   },
+   "file": "inst/gate_0040.npz",
+   "sha256": "609460c47ee139799ae98c76d342330c4a7feba36a77a8479de9eaed08a30894",
+   "pre_sha256": "b70c69a0e12dd6f6130497ca1a02089e02d453f273be354f2138a615df8957eb",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.04219842941873948,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0041",
+   "split": "eval",
+   "params": {
+    "tp": 13.248346723071151,
+    "e1": 64.72298982704942,
+    "e2": 62.72630069438244,
+    "fy": 425.4673610437192,
+    "Np": 75.40045491665748
+   },
+   "file": "inst/gate_0041.npz",
+   "sha256": "f8296e16af8d6024fd80c0e20bb19a88f6aa7966c380eda2e235bb8bcab097c1",
+   "pre_sha256": "27e7df9d62e8c94ac423f649f26f077a67711d8f0a1754810fd57cfb4be98ff5",
+   "nodes": 8413,
+   "unknowns": 25259,
+   "Theta_max": 0.037613484642162937,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0042",
+   "split": "eval",
+   "params": {
+    "tp": 20.56735087561131,
+    "e1": 62.67982628936271,
+    "e2": 63.87983199036504,
+    "fy": 440.82676446543553,
+    "Np": 80.44284547096257
+   },
+   "file": "inst/gate_0042.npz",
+   "sha256": "256013797e8702a01b4a8b4dedf43a37e9e57bfe99a92b81a9a14a2d14d81e5c",
+   "pre_sha256": "180a72635f8865c50f7dac1fff857939c62b7f7f65451994aca4937b9e80081c",
+   "nodes": 8413,
+   "unknowns": 25259,
+   "Theta_max": 0.05845662572891515,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0043",
+   "split": "eval",
+   "params": {
+    "tp": 19.346438610972648,
+    "e1": 63.81003876945117,
+    "e2": 56.60256209801042,
+    "fy": 429.18520032799165,
+    "Np": 99.60062201506749
+   },
+   "file": "inst/gate_0043.npz",
+   "sha256": "3ea9556b3b5dc8cede4106599aa1449e6031574772511d1f1c44d19c63462497",
+   "pre_sha256": "2a136747387258e5885708de27342e9a0510a94fe7fc14a5f9b8b5343a490cf3",
+   "nodes": 8413,
+   "unknowns": 25259,
+   "Theta_max": 0.054629767346668315,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0044",
+   "split": "eval",
+   "params": {
+    "tp": 10.837867248458963,
+    "e1": 66.43453281528024,
+    "e2": 55.382340403109716,
+    "fy": 385.84097410902905,
+    "Np": 85.82168877858997
+   },
+   "file": "inst/gate_0044.npz",
+   "sha256": "b00551dd6e915b2327b88ddc06df7f8fb53e45bfb40eb42b934c1a238a781d9c",
+   "pre_sha256": "44b33b5cc4af45d48fda61ec6556313f73f1fc517a278c49b9ee55bbc00f30b9",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.02820103437843275,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0045",
+   "split": "eval",
+   "params": {
+    "tp": 13.59118861850047,
+    "e1": 63.34089251071539,
+    "e2": 59.792814124113825,
+    "fy": 405.22031414105726,
+    "Np": 73.38242207255243
+   },
+   "file": "inst/gate_0045.npz",
+   "sha256": "e4c86d7da3839ecdc04d46698617682a51ed9cf15fe7f911e9c96b8185e531be",
+   "pre_sha256": "c56750a7eb01c6054b8e855c33b9f89bd0540bb0493eb465cf8f1ab3f93d5bd9",
+   "nodes": 8413,
+   "unknowns": 25259,
+   "Theta_max": 0.0379295708757693,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0046",
+   "split": "eval",
+   "params": {
+    "tp": 16.529427430789294,
+    "e1": 55.31768098165643,
+    "e2": 64.97775518483061,
+    "fy": 449.5246181817672,
+    "Np": 71.43641937910465
+   },
+   "file": "inst/gate_0046.npz",
+   "sha256": "083f9a9589e36289110630164e059de65a0b125babe07586f7af4fc210a07425",
+   "pre_sha256": "df7cff502bb192429a2516663772b2ad0386d0f00f8de2625a1abf36ea0d1764",
+   "nodes": 8413,
+   "unknowns": 25259,
+   "Theta_max": 0.052870114926916,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0047",
+   "split": "eval",
+   "params": {
+    "tp": 19.910298382344195,
+    "e1": 60.18093915816207,
+    "e2": 68.55425364494539,
+    "fy": 368.4110202233711,
+    "Np": 120.15021101127496
+   },
+   "file": "inst/gate_0047.npz",
+   "sha256": "fa57d47e1539710f9b346ab1df43c42e0e9848baa87203d848a066a1854e0b82",
+   "pre_sha256": "66d94885fbf8893977529c744ba4a9fdce250e2696f1d585f09239af5b669fb6",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.055260953715094485,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0048",
+   "split": "eval",
+   "params": {
+    "tp": 17.509683078486233,
+    "e1": 66.08512262392465,
+    "e2": 63.91726949895596,
+    "fy": 371.6014968149691,
+    "Np": 117.42956354224707
+   },
+   "file": "inst/gate_0048.npz",
+   "sha256": "36105c212f14807af4c944685b391f2e47e31738070c087fb918412ce4ddb837",
+   "pre_sha256": "39f3164ed09879b0e2cf2026d6bbb344368ac2b3dfed7447703c0abcbbee7969",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.04686665255905592,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0049",
+   "split": "eval",
+   "params": {
+    "tp": 23.169292249522645,
+    "e1": 73.05973351161725,
+    "e2": 62.92057789907137,
+    "fy": 358.5379986316761,
+    "Np": 88.99113102590864
+   },
+   "file": "inst/gate_0049.npz",
+   "sha256": "7603c6dcae4e98b13ecc6c35e32b0499c2a8252858ca26b3e8cd38b68320226f",
+   "pre_sha256": "bea2032505250769081d9e9d773a0c4db53b34c069a8b6e5bb3352c32806c39f",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.05620410074169169,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0050",
+   "split": "eval",
+   "params": {
+    "tp": 18.082322337865115,
+    "e1": 55.369705665256774,
+    "e2": 74.78307088103243,
+    "fy": 458.60702631157784,
+    "Np": 66.8745678103498
+   },
+   "file": "inst/gate_0050.npz",
+   "sha256": "3da2c3307be71c6827c96cc3ef2d038fa0cbffaaa8c131653ccdca636cbcdf0a",
+   "pre_sha256": "7579911aa930e03c25209ad9176a046252aba8827e3385971ab907ca17bbb4d7",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.0576785784540399,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0051",
+   "split": "eval",
+   "params": {
+    "tp": 11.461815813124392,
+    "e1": 57.54594823197564,
+    "e2": 71.20543568769196,
+    "fy": 354.93880180642077,
+    "Np": 72.51146953259222
+   },
+   "file": "inst/gate_0051.npz",
+   "sha256": "fd6591192db818bf1de372628531294c181e93b3bd1691daef134ea4bc2027bc",
+   "pre_sha256": "2204b4a21e6aeb5c57fed11375ec7353afee2e20bcc3bf215d1af18005754856",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.03209884310865662,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0052",
+   "split": "eval",
+   "params": {
+    "tp": 22.39749691837889,
+    "e1": 73.09227528960471,
+    "e2": 71.34103831830922,
+    "fy": 392.8520687022343,
+    "Np": 97.11237154264451
+   },
+   "file": "inst/gate_0052.npz",
+   "sha256": "f0590d064c03b702ba4916bf4ad5b12bdad458d24234a24f991b01287b58680b",
+   "pre_sha256": "85ba6c7daffff5863e0ff3c7cdc6706ca6b08f79c330353a8091426ba8a49a94",
+   "nodes": 8851,
+   "unknowns": 26573,
+   "Theta_max": 0.05719318729715232,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0053",
+   "split": "eval",
+   "params": {
+    "tp": 18.979937917719347,
+    "e1": 66.60198036376477,
+    "e2": 58.533284861233504,
+    "fy": 347.7204673539189,
+    "Np": 67.45515259294228
+   },
+   "file": "inst/gate_0053.npz",
+   "sha256": "59919fcdb1eba28940c3a36854082e9d5e5adff389e75ad078af33ebd6ffc8b1",
+   "pre_sha256": "2690981535f362e2a0b34b67ad457fb5a2521364e2bdf7a37bdf88c6bf3c36e0",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.04844771263381453,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0054",
+   "split": "eval",
+   "params": {
+    "tp": 20.952828865152668,
+    "e1": 59.77031097377083,
+    "e2": 70.79134277337769,
+    "fy": 457.39675143545395,
+    "Np": 104.35191409613816
+   },
+   "file": "inst/gate_0054.npz",
+   "sha256": "d28253a983f452886a4ec9295abf928acb6c0078160c8b9f0e317aac4c080826",
+   "pre_sha256": "95317fa18ab12c5a4cbda47d4ca4a33319f95df94b8688248129b7551ed0c217",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.060719094324850925,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0055",
+   "split": "eval",
+   "params": {
+    "tp": 16.86106343340296,
+    "e1": 60.45401758080908,
+    "e2": 73.20181119281621,
+    "fy": 426.3411793703452,
+    "Np": 87.04266285398293
+   },
+   "file": "inst/gate_0055.npz",
+   "sha256": "371ae81f0437ed1a4a808f1cea4f7d451c2019acedfe3801340910336b966415",
+   "pre_sha256": "7a19058cb7e53bfb4293622df7de5b34476ab9cc4e25ec57c432bdcf43746060",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.05123257542160639,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0056",
+   "split": "eval",
+   "params": {
+    "tp": 20.654990056792307,
+    "e1": 73.23776441333725,
+    "e2": 72.14533478967263,
+    "fy": 365.87621695001656,
+    "Np": 84.5354865301604
+   },
+   "file": "inst/gate_0056.npz",
+   "sha256": "735af62e1c82e8bd5713d7fb04d5efa082a066f8db917ed6ee27de3764f9c88d",
+   "pre_sha256": "e4592c68b2d8e5647506bd4393b32cfe33642f41488ed6c145f175ce27fcd6fa",
+   "nodes": 8851,
+   "unknowns": 26573,
+   "Theta_max": 0.05246317932091603,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0057",
+   "split": "eval",
+   "params": {
+    "tp": 23.471697260134665,
+    "e1": 64.45259584729304,
+    "e2": 55.727521010379206,
+    "fy": 387.15634833691763,
+    "Np": 97.24364862827079
+   },
+   "file": "inst/gate_0057.npz",
+   "sha256": "96c90005f43e1f28174559b3802b326fd8dbfd4ac78326968f98af1d39e02dd2",
+   "pre_sha256": "165ee3a5e1f0abfbfd0655cfbee36cb07291b60f8c9e40705fe52aaa416f0b8e",
+   "nodes": 8413,
+   "unknowns": 25259,
+   "Theta_max": 0.059663045700342504,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0058",
+   "split": "eval",
+   "params": {
+    "tp": 16.03421741245689,
+    "e1": 61.37200491183693,
+    "e2": 56.8916355276296,
+    "fy": 434.22052806266066,
+    "Np": 62.321476295511985
+   },
+   "file": "inst/gate_0058.npz",
+   "sha256": "728a5892de0e10fa62fc63301bc49072befbd3306422d04459da0d751d31eff7",
+   "pre_sha256": "131e906be6d74051a808b81b54a7b8bb9bda0b773efb2e21e5c07a1fe700f27c",
+   "nodes": 8413,
+   "unknowns": 25259,
+   "Theta_max": 0.04725779534195715,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0059",
+   "split": "eval",
+   "params": {
+    "tp": 23.60759204992442,
+    "e1": 62.60808651949188,
+    "e2": 57.09535666288512,
+    "fy": 438.8146748444958,
+    "Np": 121.88653365675488
+   },
+   "file": "inst/gate_0059.npz",
+   "sha256": "ac20f9f5ec519f4886f7c1aa1b4fc26f473ff184b19f865dd23d7b71c9c11d43",
+   "pre_sha256": "8c029e55d51671750518870c27f16dea2cfd1c3f94de7abf6e5c8ef76ef33176",
+   "nodes": 8413,
+   "unknowns": 25259,
+   "Theta_max": 0.06181158083533915,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0060",
+   "split": "eval",
+   "params": {
+    "tp": 14.96093927618292,
+    "e1": 59.88381108147228,
+    "e2": 56.28665373188561,
+    "fy": 361.98181947260304,
+    "Np": 105.73273065370878
+   },
+   "file": "inst/gate_0060.npz",
+   "sha256": "c8a1e6060b665b2243497f004b70cc87039a16afa97d46b7dedceb96b0ac070e",
+   "pre_sha256": "754ae6053a67745e8f6f08fb98eb2ab1325c87fb14f343fffc93ea17712effaa",
+   "nodes": 8413,
+   "unknowns": 25259,
+   "Theta_max": 0.04069088529598948,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0061",
+   "split": "eval",
+   "params": {
+    "tp": 18.76902503207809,
+    "e1": 56.95288736614388,
+    "e2": 66.98022531251637,
+    "fy": 394.1630330712632,
+    "Np": 128.4113495752103
+   },
+   "file": "inst/gate_0061.npz",
+   "sha256": "8978d30696f14e909b04068f0516be48dcb23713d11c0dfea4baa264e775bdf6",
+   "pre_sha256": "0d9d7da38d3ff948666f94e1038ae030591b148ecef1b1c6d55eddea782ec48b",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.05521209064565845,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0062",
+   "split": "eval",
+   "params": {
+    "tp": 20.54097264178796,
+    "e1": 57.417820073102185,
+    "e2": 68.44532994463844,
+    "fy": 382.52488961223355,
+    "Np": 81.94009184739744
+   },
+   "file": "inst/gate_0062.npz",
+   "sha256": "4d3be21fccda8f36106269627007e607b687de341924a6360d4a67ea1248e412",
+   "pre_sha256": "3dece12d79770d7cf526f5a44091191d41b5613967f9575c29092305170c06d0",
+   "nodes": 8632,
+   "unknowns": 25916,
+   "Theta_max": 0.0580749244174248,
+   "preload_ok": true
+  },
+  {
+   "id": "gate_0063",
+   "split": "eval",
+   "params": {
+    "tp": 21.43443488871396,
+    "e1": 61.40582733135239,
+    "e2": 55.770577556685396,
+    "fy": 358.9064522312495,
+    "Np": 119.6200867654868
+   },
+   "file": "inst/gate_0063.npz",
+   "sha256": "3c923e7d2ec0bbcbd2d1eab1e069857dc115ad07a9c8409bf1e6ff8684fa9b24",
+   "pre_sha256": "6a9e389261bff6bf7be4789ea926dfa8741b2ad1fbbf7d40291b1da52f9832e9",
+   "nodes": 8413,
+   "unknowns": 25259,
+   "Theta_max": 0.056166015265385075,
+   "preload_ok": true
+  }
+ ]
+}

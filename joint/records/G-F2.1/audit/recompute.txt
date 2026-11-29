@@ -1,0 +1,54 @@
+seed 5: median 0.8372%  p90 1.9220%  largest 5.868%  pairs not finite 0
+  agrees  seed 5 median: 0.008372434655725458 here, 0.008372434655725458 in the verdict file
+  agrees  seed 5 p90: 0.01921983933521161 here, 0.01921983933521161 in the verdict file
+  agrees  seed 5 max: 0.058682110988293124 here, 0.058682110988293124 in the verdict file
+  agrees  seed 5 not_finite: 0 here, 0 in the verdict file
+  agrees  seed 5 level 1 median: 0.0057633217098896905 here, 0.0057633217098896905 in the verdict file
+  agrees  seed 5 level 2 median: 0.005836512780966863 here, 0.005836512780966863 in the verdict file
+  agrees  seed 5 level 3 median: 0.006888473689908581 here, 0.006888473689908581 in the verdict file
+  agrees  seed 5 level 4 median: 0.007923711520930854 here, 0.007923711520930854 in the verdict file
+  agrees  seed 5 level 5 median: 0.008801532632125353 here, 0.008801532632125353 in the verdict file
+  agrees  seed 5 level 6 median: 0.010224646756161637 here, 0.010224646756161637 in the verdict file
+  agrees  seed 5 level 7 median: 0.015647295654560356 here, 0.015647295654560356 in the verdict file
+  agrees  seed 5 exact value median: 0.008726387943875813 here, 0.008726387943875813 in the verdict file
+  agrees  seed 5 exact value p90: 0.019697130770448656 here, 0.019697130770448656 in the verdict file
+  agrees  seed 5 thin plates (7 members) median: 0.01299985058634423 here, 0.01299985058634423 in the verdict file
+  agrees  seed 5 thin plates p90: 0.03297675541534876 here, 0.03297675541534876 in the verdict file
+seed 6: median 0.8005%  p90 1.6321%  largest 6.902%  pairs not finite 0
+  agrees  seed 6 median: 0.008004702122525575 here, 0.008004702122525575 in the verdict file
+  agrees  seed 6 p90: 0.01632062011461677 here, 0.01632062011461677 in the verdict file
+  agrees  seed 6 max: 0.06902364439895203 here, 0.06902364439895203 in the verdict file
+  agrees  seed 6 not_finite: 0 here, 0 in the verdict file
+  agrees  seed 6 level 1 median: 0.007098336353289159 here, 0.007098336353289159 in the verdict file
+  agrees  seed 6 level 2 median: 0.004889809540407075 here, 0.004889809540407075 in the verdict file
+  agrees  seed 6 level 3 median: 0.007241834765692734 here, 0.007241834765692734 in the verdict file
+  agrees  seed 6 level 4 median: 0.007293822916976445 here, 0.007293822916976445 in the verdict file
+  agrees  seed 6 level 5 median: 0.006990540743012086 here, 0.006990540743012086 in the verdict file
+  agrees  seed 6 level 6 median: 0.00997980306401769 here, 0.00997980306401769 in the verdict file
+  agrees  seed 6 level 7 median: 0.013296710949950885 here, 0.013296710949950885 in the verdict file
+  agrees  seed 6 exact value median: 0.008295923745056832 here, 0.008295923745056832 in the verdict file
+  agrees  seed 6 exact value p90: 0.016509900273803547 here, 0.016509900273803547 in the verdict file
+  agrees  seed 6 thin plates (7 members) median: 0.011835188411466913 here, 0.011835188411466913 in the verdict file
+  agrees  seed 6 thin plates p90: 0.033094206981347754 here, 0.033094206981347754 in the verdict file
+seed 7: median 0.9344%  p90 1.9689%  largest 6.988%  pairs not finite 0
+  agrees  seed 7 median: 0.009343690599839971 here, 0.009343690599839971 in the verdict file
+  agrees  seed 7 p90: 0.019689332217268832 here, 0.019689332217268832 in the verdict file
+  agrees  seed 7 max: 0.06987897837783796 here, 0.06987897837783796 in the verdict file
+  agrees  seed 7 not_finite: 0 here, 0 in the verdict file
+  agrees  seed 7 level 1 median: 0.005220250013122152 here, 0.005220250013122152 in the verdict file
+  agrees  seed 7 level 2 median: 0.006288297679782118 here, 0.006288297679782118 in the verdict file
+  agrees  seed 7 level 3 median: 0.00944928203492812 here, 0.00944928203492812 in the verdict file
+  agrees  seed 7 level 4 median: 0.008972590954530069 here, 0.008972590954530069 in the verdict file
+  agrees  seed 7 level 5 median: 0.007817496184039596 here, 0.007817496184039596 in the verdict file
+  agrees  seed 7 level 6 median: 0.010994646130030428 here, 0.010994646130030428 in the verdict file
+  agrees  seed 7 level 7 median: 0.016572306435270856 here, 0.016572306435270856 in the verdict file
+  agrees  seed 7 exact value median: 0.009633754134572625 here, 0.009633754134572625 in the verdict file
+  agrees  seed 7 exact value p90: 0.02008107981896952 here, 0.02008107981896952 in the verdict file
+  agrees  seed 7 thin plates (7 members) median: 0.016808188209604058 here, 0.016808188209604058 in the verdict file
+  agrees  seed 7 thin plates p90: 0.04074301172943509 here, 0.04074301172943509 in the verdict file
+across seeds, median: 0.8372% against the line 5%
+  agrees  across seeds median: 0.008372434655725458 here, 0.008372434655725458 in the verdict file
+across seeds, p90: 1.9220% against the line 10%
+  agrees  across seeds p90: 0.01921983933521161 here, 0.01921983933521161 in the verdict file
+verdict here: PASS; in the verdict file: PASS
+RECOMPUTATION AGREES (47 of 47 values)

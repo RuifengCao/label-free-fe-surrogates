@@ -1,0 +1,136 @@
+=== 2026-11-25 18:49:39 session 1: chain --do generate --what sample --data data_gate --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers 24 --do label --what sample --data data_gate --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers 24 --do check-labels --what sample --data data_gate --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers 24
+=== chain 2026-11-25 18:49:39: generate --what sample --data data_gate --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers 24
+gate_0016 36.3 s preload ok
+gate_0008 37.0 s preload ok
+gate_0011 37.6 s preload ok
+gate_0004 37.9 s preload ok
+gate_0012 38.1 s preload ok
+gate_0000 38.3 s preload ok
+gate_0005 38.3 s preload ok
+gate_0006 38.6 s preload ok
+gate_0023 38.6 s preload ok
+gate_0013 38.8 s preload ok
+gate_0022 38.9 s preload ok
+gate_0007 39.4 s preload ok
+gate_0014 39.6 s preload ok
+gate_0020 39.6 s preload ok
+gate_0017 40.0 s preload ok
+gate_0015 40.0 s preload ok
+gate_0001 40.8 s preload ok
+gate_0021 41.4 s preload ok
+gate_0010 41.5 s preload ok
+gate_0018 42.7 s preload ok
+gate_0009 43.2 s preload ok
+gate_0002 44.6 s preload ok
+gate_0019 48.0 s preload ok
+gate_0003 73.8 s preload ok
+gate_0024 37.5 s preload ok
+gate_0025 37.1 s preload ok
+gate_0030 36.0 s preload ok
+gate_0027 37.1 s preload ok
+gate_0029 36.8 s preload ok
+gate_0031 37.0 s preload ok
+gate_0032 37.4 s preload ok
+gate_0026 38.4 s preload ok
+gate_0028 38.1 s preload ok
+gate_0035 37.3 s preload ok
+gate_0033 38.3 s preload ok
+gate_0039 37.7 s preload ok
+gate_0036 38.4 s preload ok
+gate_0042 36.5 s preload ok
+gate_0038 38.4 s preload ok
+gate_0040 38.0 s preload ok
+gate_0043 36.1 s preload ok
+gate_0037 40.3 s preload ok
+gate_0041 39.4 s preload ok
+gate_0045 37.1 s preload ok
+gate_0044 39.1 s preload ok
+gate_0034 45.3 s preload ok
+gate_0046 36.2 s preload ok
+gate_0049 36.5 s preload ok
+gate_0048 37.1 s preload ok
+gate_0050 36.8 s preload ok
+gate_0053 36.8 s preload ok
+gate_0057 35.9 s preload ok
+gate_0054 36.8 s preload ok
+gate_0051 37.9 s preload ok
+gate_0055 37.5 s preload ok
+gate_0059 35.8 s preload ok
+gate_0058 36.7 s preload ok
+gate_0063 35.1 s preload ok
+gate_0056 37.8 s preload ok
+gate_0062 36.4 s preload ok
+gate_0061 36.8 s preload ok
+gate_0052 39.9 s preload ok
+gate_0047 41.2 s preload ok
+gate_0060 38.2 s preload ok
+data_gate/manifest.json
+=== chain 2026-11-25 18:51:36: label --what sample --data data_gate --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers 24
+gate_0016 134.23 s converged
+gate_0008 145.17 s converged
+gate_0023 154.92 s converged
+gate_0001 156.67 s converged
+gate_0017 157.14 s converged
+gate_0018 158.47 s converged
+gate_0003 159.2 s converged
+gate_0012 159.74 s converged
+gate_0010 160.19 s converged
+gate_0013 160.61 s converged
+gate_0022 161.12 s converged
+gate_0021 162.02 s converged
+gate_0009 164.05 s converged
+gate_0020 164.11 s converged
+gate_0004 166.57 s converged
+gate_0000 171.05 s converged
+gate_0019 172.51 s converged
+gate_0011 174.82 s converged
+gate_0005 175.89 s converged
+gate_0006 178.67 s converged
+gate_0002 180.12 s converged
+gate_0014 192.57 s converged
+gate_0007 197.44 s converged
+gate_0015 205.48 s converged
+gate_0024 149.99 s converged
+gate_0026 144.65 s converged
+gate_0031 150.55 s converged
+gate_0028 156.22 s converged
+gate_0037 150.23 s converged
+gate_0025 171.62 s converged
+gate_0027 160.4 s converged
+gate_0041 147.09 s converged
+gate_0034 168.39 s converged
+gate_0042 153.97 s converged
+gate_0040 157.49 s converged
+gate_0038 164.06 s converged
+gate_0033 170.61 s converged
+gate_0044 152.63 s converged
+gate_0036 169.4 s converged
+gate_0029 179.26 s converged
+gate_0045 147.81 s converged
+gate_0039 170.72 s converged
+gate_0035 185.05 s converged
+gate_0043 168.81 s converged
+gate_0032 187.61 s converged
+gate_0030 209.8 s converged
+gate_0046 187.29 s converged
+gate_0047 189.99 s converged
+gate_0054 142.68 s converged
+gate_0048 175.55 s converged
+gate_0059 132.79 s converged
+gate_0058 140.99 s converged
+gate_0055 152.75 s converged
+gate_0049 176.25 s converged
+gate_0053 164.15 s converged
+gate_0050 170.96 s converged
+gate_0060 150.13 s converged
+gate_0052 173.22 s converged
+gate_0051 185.59 s converged
+gate_0057 176.51 s converged
+gate_0056 178.21 s converged
+gate_0062 180.41 s converged
+gate_0063 179.9 s converged
+gate_0061 195.03 s converged
+labelled 64
+=== chain 2026-11-25 19:00:24: check-labels --what sample --data data_gate --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers 24
+{"labels": 64, "needed": 64, "missing": [], "levels_ok": true, "converged": true, "preload_ok": true, "worst": {"min_gap": 0.0, "min_lambda": -3.6820587304643354e-11, "max_complementarity": 1.3980362356032454e-11, "max_lambda_inactive": 3.6820587304643354e-11, "max_residual_unconstrained": 1.1604164640064941e-09}, "within_limits": {"min_gap": true, "min_lambda": true, "max_complementarity": true, "max_lambda_inactive": true, "max_residual_unconstrained": true}, "max_M_vs_M_sigma": 2.8425991227170627e-13, "ok": true, "solvers": ["pardiso"], "solver_ok": true, "reference_notes": {}, "reference_ok": true, "members": 64}
+=== chain ended 2026-11-25 19:01:32

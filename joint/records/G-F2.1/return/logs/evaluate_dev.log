@@ -1,0 +1,33 @@
+=== 2026-11-28 00:22:31 session 3: evaluate --what dev --runs runs --data data --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers 10
+dev_S1 evaluated, 1 of 31, 2454 s
+dev_S2 evaluated, 2 of 31, 2464 s
+dev_T25lo evaluated, 3 of 31, 2517 s
+dev_X2 evaluated, 4 of 31, 2588 s
+dev_C evaluated, 5 of 31, 2634 s
+dev_X1 evaluated, 6 of 31, 2747 s
+dev_X3 evaluated, 7 of 31, 2878 s
+dev_T10hi evaluated, 8 of 31, 3124 s
+dev_W2 evaluated, 9 of 31, 3294 s
+dev_W1 evaluated, 10 of 31, 3307 s
+dev_X4 evaluated, 11 of 31, 5157 s
+eval_0000 evaluated, 12 of 31, 5262 s
+eval_0002 evaluated, 13 of 31, 5367 s
+eval_0004 evaluated, 14 of 31, 5527 s
+eval_0003 evaluated, 15 of 31, 5569 s
+eval_0005 evaluated, 16 of 31, 5754 s
+eval_0001 evaluated, 17 of 31, 5755 s
+eval_0008 evaluated, 18 of 31, 6006 s
+eval_0006 evaluated, 19 of 31, 6127 s
+eval_0007 evaluated, 20 of 31, 6215 s
+eval_0010 evaluated, 21 of 31, 8046 s
+eval_0011 evaluated, 22 of 31, 8073 s
+eval_0009 evaluated, 23 of 31, 8083 s
+eval_0013 evaluated, 24 of 31, 8304 s
+eval_0015 evaluated, 25 of 31, 8395 s
+eval_0012 evaluated, 26 of 31, 8444 s
+eval_0014 evaluated, 27 of 31, 8459 s
+tested_B-13_measured-mean evaluated, 28 of 31, 8643 s
+tested_B-19_measured-mean evaluated, 29 of 31, 8676 s
+tested_B-13_nominal evaluated, 30 of 31, 8791 s
+tested_B-19_nominal evaluated, 31 of 31, 9926 s
+{"5": "finished", "6": "finished", "7": "finished"}

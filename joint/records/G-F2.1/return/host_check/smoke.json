@@ -1,0 +1,151 @@
+{
+ "what": "G-F2.1 host check (reduced)",
+ "config_sha256": "442368dbacb6d49818b33884924d20a3e9b7f741b56956eb5153b66023da4f61",
+ "sample_seed": 20260102,
+ "device": "cuda",
+ "workers": 24,
+ "machine": {
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "python": "3.13.16",
+  "processors": 48,
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "torch": "2.14.1+cu130",
+  "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+  "gpu_memory_GiB": 94.97
+ },
+ "seconds": {
+  "development_data": 60.5,
+  "sample": 56.9,
+  "training": 31.0,
+  "predictions": 5.2,
+  "evaluations": 415.0
+ },
+ "checks": {
+  "used_seed_refused": true,
+  "early_seed_refused": true,
+  "late_seed_refused": true,
+  "day_that_has_not_come_refused": true,
+  "nothing_written_by_a_refused_sample": true,
+  "other_configuration_refused_in_the_sample_folder": true,
+  "second_cycle_without_first_refused": true,
+  "other_seed_refused": true,
+  "a_cycle_without_its_predictions_is_not_finished": true,
+  "no_prediction_on_the_sample_before_every_training_has_ended": true,
+  "no_evaluation_of_the_sample_before_every_seed_has_its_record": true,
+  "incomplete_before_the_last_prediction": true,
+  "a_prediction_is_not_made_twice": true,
+  "incomplete_before_the_evaluation": true,
+  "sparse_solver_not_loaded_where_torch_ran": true,
+  "torch_not_loaded_where_the_pools_were_forked": true,
+  "exact_for_the_judged_reading_only": true,
+  "the_evaluations_record_what_they_read": true,
+  "verdict_is_complete": true
+ },
+ "stages": {
+  "data": "ended with exit code 0",
+  "train": "ended with exit code 0",
+  "evaluate": "ended with exit code 0"
+ },
+ "verdict": {
+  "verdict": "FAIL",
+  "why": "median inf% against 5%; p90 inf% against 10%",
+  "complete": true,
+  "per_seed": {
+   "5": {
+    "median": Infinity,
+    "p90": Infinity,
+    "max": Infinity,
+    "n": 14,
+    "not_finite": 9
+   },
+   "6": {
+    "median": Infinity,
+    "p90": Infinity,
+    "max": Infinity,
+    "n": 14,
+    "not_finite": 7
+   },
+   "7": {
+    "median": Infinity,
+    "p90": Infinity,
+    "max": Infinity,
+    "n": 14,
+    "not_finite": 7
+   }
+  },
+  "across_seeds": {
+   "median": Infinity,
+   "p90": Infinity
+  },
+  "sample": {
+   "seed": 20260102,
+   "members": 2,
+   "levels": 7,
+   "pairs": 14,
+   "thin_members": 1,
+   "evaluation_sha256": "1c55d5ad583448d74449abb8f88e3a90f12a210613f14285dba2ac01eeede6a8",
+   "inputs": {
+    "predictions": {
+     "5": {
+      "preds.npz": "54bba3a9e56650a4340b3fff84d2545127682cd293fb7a3c5ab282887116e715",
+      "preds_condensed.npz": "19660fc032aec9cf7703bc3d59cda50f49110625ac86a3616ee100de5cd97d60",
+      "preds_base.npz": "59341d8bd8101b83f7faeacbf7435e507e47a0ef45a7e88c897633a392f978d1",
+      "condense.json": "5a8410d6e812e9dd604b0df4cc5710d6ac595805812a76fb7f38318acc07f241"
+     },
+     "6": {
+      "preds.npz": "c1584aa1ae054c49860374744b0946b73922ffb32d28fc391b56e2046ef958c5",
+      "preds_condensed.npz": "7321c20a085fa6d67f3eaf3f0fb69b54b0783130b95acce303a56868fd23eb5c",
+      "preds_base.npz": "342f8b790e7af760520b8bc68516fb790dbe44ede63eedd22bbe16b32373c842",
+      "condense.json": "fa7d98f290795fd8040c2389451d2c58a17c0a9be1e75ea2595d0f25567083bd"
+     },
+     "7": {
+      "preds.npz": "faaa3b31d3adec0c30a686f03e56d92b1aaa37d27b6897d72a8877d9c4e33843",
+      "preds_condensed.npz": "33d02b002d1d4bffe6745b7f8f00953663cecae530ce1ce4f1367189e19435d9",
+      "preds_base.npz": "a23cfb01b2158fea810341801eb7121cfb1b957d1fbddebbe51e0bb9fd683293",
+      "condense.json": "80c3a893dd6a3bd3ed4f1dc6cbd34e497317cfe22fe1f8799c6eb4ccffe32572"
+     }
+    },
+    "manifest_sha256": "61ca87e674c6fe69a7541021da71891d356a6c3a5671c24ec1cf39e83896a043",
+    "ledger_sha256": "3aac55365a6033ec5daffcb6410fc22fa2d3aece447c8e0d70e5759df2a5f70a",
+    "linear_solver": "pardiso"
+   }
+  },
+  "exact": {
+   "quantity": "curveD_exact_err",
+   "reading": "condensed",
+   "per_seed": {
+    "5": {
+     "median": Infinity,
+     "p90": Infinity,
+     "max": Infinity,
+     "n": 14,
+     "not_finite": 14
+    },
+    "6": {
+     "median": Infinity,
+     "p90": Infinity,
+     "max": Infinity,
+     "n": 14,
+     "not_finite": 11
+    },
+    "7": {
+     "median": Infinity,
+     "p90": Infinity,
+     "max": Infinity,
+     "n": 14,
+     "not_finite": 9
+    }
+   },
+   "across_seeds": {
+    "median": Infinity,
+    "p90": Infinity
+   },
+   "same_side_of_each_line": {
+    "median": true,
+    "p90": true
+   }
+  }
+ },
+ "ok": true
+}

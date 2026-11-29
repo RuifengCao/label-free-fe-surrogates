@@ -1,0 +1,198 @@
+=== 2026-11-25 18:37:49 session 1: chain --do generate --what train --data data --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers 24 --do label --what train --data data --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers 24 --do check-labels --what train --data data --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers 24
+=== chain 2026-11-25 18:37:49: generate --what train --data data --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers 24
+train_0022 37.7 s preload ok
+train_0021 37.8 s preload ok
+train_0000 38.1 s preload ok
+train_0007 38.1 s preload ok
+train_0015 38.7 s preload ok
+train_0014 39.0 s preload ok
+train_0002 39.1 s preload ok
+train_0010 39.2 s preload ok
+train_0004 39.2 s preload ok
+train_0020 39.3 s preload ok
+train_0018 39.5 s preload ok
+train_0005 39.7 s preload ok
+train_0016 39.9 s preload ok
+train_0009 39.9 s preload ok
+train_0008 40.2 s preload ok
+train_0012 40.9 s preload ok
+train_0023 41.4 s preload ok
+train_0011 42.3 s preload ok
+train_0017 42.6 s preload ok
+train_0003 43.1 s preload ok
+train_0013 43.5 s preload ok
+train_0006 44.0 s preload ok
+train_0019 46.2 s preload ok
+train_0001 52.7 s preload ok
+train_0024 36.6 s preload ok
+train_0025 36.8 s preload ok
+train_0027 36.7 s preload ok
+train_0026 37.7 s preload ok
+train_0031 36.9 s preload ok
+train_0029 37.5 s preload ok
+train_0037 37.2 s preload ok
+train_0033 37.8 s preload ok
+train_0034 38.2 s preload ok
+train_0040 36.6 s preload ok
+train_0032 39.2 s preload ok
+train_0038 38.5 s preload ok
+train_0035 39.4 s preload ok
+train_0036 40.2 s preload ok
+train_0028 41.4 s preload ok
+train_0030 41.4 s preload ok
+train_0041 38.7 s preload ok
+train_0044 38.2 s preload ok
+train_0042 39.3 s preload ok
+train_0043 39.1 s preload ok
+train_0046 36.1 s preload ok
+train_0039 41.6 s preload ok
+train_0045 38.7 s preload ok
+train_0047 35.1 s preload ok
+train_0050 36.2 s preload ok
+train_0048 36.7 s preload ok
+train_0049 38.5 s preload ok
+train_0053 36.9 s preload ok
+train_0057 35.5 s preload ok
+train_0055 36.8 s preload ok
+train_0054 37.7 s preload ok
+train_0051 39.8 s preload ok
+train_0060 36.9 s preload ok
+train_0063 35.9 s preload ok
+train_0059 38.1 s preload ok
+train_0061 37.4 s preload ok
+train_0066 35.7 s preload ok
+train_0067 35.8 s preload ok
+train_0062 38.6 s preload ok
+train_0056 41.2 s preload ok
+train_0052 43.1 s preload ok
+train_0064 38.9 s preload ok
+train_0070 37.3 s preload ok
+train_0069 37.7 s preload ok
+train_0068 38.3 s preload ok
+train_0065 39.4 s preload ok
+train_0071 38.7 s preload ok
+train_0058 50.4 s preload ok
+train_0073 36.6 s preload ok
+train_0072 38.4 s preload ok
+train_0074 37.7 s preload ok
+train_0075 37.7 s preload ok
+train_0079 35.6 s preload ok
+train_0080 35.7 s preload ok
+train_0076 38.8 s preload ok
+train_0084 35.2 s preload ok
+train_0082 36.5 s preload ok
+train_0081 38.0 s preload ok
+train_0085 36.7 s preload ok
+train_0077 41.2 s preload ok
+train_0086 37.4 s preload ok
+train_0078 41.5 s preload ok
+train_0090 36.7 s preload ok
+train_0091 36.9 s preload ok
+train_0088 38.1 s preload ok
+train_0092 37.1 s preload ok
+train_0087 39.0 s preload ok
+train_0093 37.9 s preload ok
+train_0083 42.9 s preload ok
+train_0089 42.4 s preload ok
+train_0094 36.7 s preload ok
+train_0095 36.5 s preload ok
+train_0097 36.5 s preload ok
+train_0096 38.3 s preload ok
+train_0098 36.0 s preload ok
+train_0103 35.0 s preload ok
+train_0101 36.9 s preload ok
+train_0104 36.5 s preload ok
+train_0099 39.0 s preload ok
+train_0106 36.5 s preload ok
+train_0105 37.8 s preload ok
+train_0100 41.2 s preload ok
+train_0109 36.7 s preload ok
+train_0108 37.2 s preload ok
+train_0111 37.0 s preload ok
+train_0112 37.4 s preload ok
+train_0102 42.4 s preload ok
+train_0107 40.3 s preload ok
+train_0110 39.6 s preload ok
+train_0115 37.9 s preload ok
+train_0116 36.6 s preload ok
+train_0117 37.0 s preload ok
+train_0113 42.1 s preload ok
+train_0114 42.4 s preload ok
+train_0118 37.3 s preload ok
+train_0119 38.3 s preload ok
+train_0121 37.5 s preload ok
+train_0120 38.0 s preload ok
+train_0123 36.7 s preload ok
+train_0122 39.6 s preload ok
+train_0125 37.3 s preload ok
+train_0126 38.3 s preload ok
+train_0127 37.3 s preload ok
+eval_0000 38.3 s preload ok
+eval_0002 37.5 s preload ok
+train_0124 42.0 s preload ok
+eval_0003 37.9 s preload ok
+eval_0001 39.9 s preload ok
+eval_0004 39.5 s preload ok
+eval_0010 36.7 s preload ok
+eval_0009 36.8 s preload ok
+eval_0007 38.4 s preload ok
+eval_0008 38.0 s preload ok
+eval_0005 42.4 s preload ok
+eval_0011 38.1 s preload ok
+eval_0006 43.1 s preload ok
+eval_0012 38.4 s preload ok
+eval_0013 38.9 s preload ok
+eval_0015 38.2 s preload ok
+eval_0014 44.2 s preload ok
+dev_S1 34.4 s preload ok
+dev_W2 37.2 s preload ok
+dev_S2 36.0 s preload ok
+dev_C 36.0 s preload ok
+dev_T25lo 34.6 s preload ok
+dev_W1 40.0 s preload ok
+dev_X1 35.7 s preload ok
+dev_X3 36.1 s preload ok
+dev_T10hi 38.4 s preload ok
+dev_X2 37.6 s preload ok
+tested_B-19_measured-mean 35.1 s preload ok
+tested_B-19_nominal 35.9 s preload ok
+dev_X4 38.5 s preload ok
+tested_B-13_nominal 38.3 s preload ok
+tested_B-13_measured-mean 37.7 s preload ok
+data/manifest.json
+=== chain 2026-11-25 18:42:21: label --what train --data data --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers 24
+dev_S1 132.49 s converged
+dev_C 140.39 s converged
+dev_T10hi 144.0 s converged
+dev_X1 144.77 s converged
+eval_0003 145.04 s converged
+dev_S2 145.33 s converged
+eval_0000 147.77 s converged
+eval_0006 148.69 s converged
+dev_W1 150.71 s converged
+eval_0005 150.8 s converged
+eval_0013 151.56 s converged
+eval_0007 152.23 s converged
+eval_0009 159.76 s converged
+eval_0008 160.34 s converged
+eval_0014 166.04 s converged
+eval_0015 168.07 s converged
+eval_0012 168.88 s converged
+eval_0001 169.2 s converged
+dev_W2 170.63 s converged
+eval_0011 171.95 s converged
+eval_0004 178.4 s converged
+eval_0010 179.23 s converged
+eval_0002 181.25 s converged
+dev_T25lo 202.4 s converged
+dev_X2 138.88 s converged
+dev_X3 145.95 s converged
+tested_B-13_measured-mean 149.16 s converged
+tested_B-13_nominal 152.15 s converged
+tested_B-19_measured-mean 150.42 s converged
+dev_X4 169.24 s converged
+tested_B-19_nominal 167.93 s converged
+labelled 31
+=== chain 2026-11-25 18:47:34: check-labels --what train --data data --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers 24
+{"labels": 31, "needed": 31, "missing": [], "levels_ok": true, "converged": true, "preload_ok": true, "worst": {"min_gap": 0.0, "min_lambda": -1.5318314849159765e-11, "max_complementarity": 7.815019630125475e-12, "max_lambda_inactive": 2.7304353325794417e-11, "max_residual_unconstrained": 1.9211045666710354e-10}, "within_limits": {"min_gap": true, "min_lambda": true, "max_complementarity": true, "max_lambda_inactive": true, "max_residual_unconstrained": true}, "max_M_vs_M_sigma": 3.657326539848862e-13, "ok": true, "solvers": ["pardiso"], "solver_ok": true, "reference_notes": {}, "reference_ok": true}
+=== chain ended 2026-11-25 18:48:12

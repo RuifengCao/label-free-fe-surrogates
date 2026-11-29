@@ -1,0 +1,504 @@
+{
+ "format": 1,
+ "task": "g_f21",
+ "what": "gate G-F2.1 (joint/docs/PRESPEC_G-F2.1.md in the code archive): the CHS surrogate trained three times, seeds 5, 6 and 7, one after another, each through both cycles, and read on 64 members drawn after the stamp; the commands of joint/RUNBOOK_F21.md in their order",
+ "code": {
+  "file": "code_975ef107.tar",
+  "sha256": "975ef10787d5a1171f726fb4e09ef8966300a114fee4cce791c685da4da20e7c",
+  "main": "joint/f21/__main__.py"
+ },
+ "pip": [
+  "pypardiso==0.4.7",
+  "mkl==2026.2.1"
+ ],
+ "gpu": {
+  "allowed": [
+   {
+    "match": "RTX PRO 6000",
+    "max_hours": 20.0
+   },
+   {
+    "match": "H100",
+    "max_hours": 20.0
+   },
+   {
+    "match": "A100",
+    "max_hours": 20.0
+   }
+  ]
+ },
+ "workers": {
+  "max": 24
+ },
+ "reserve_hours": 0.25,
+ "steps": [
+  {
+   "name": "check_stamp",
+   "min_hours": 0.05,
+   "args": [
+    "write-config",
+    "--out",
+    "records/config.json",
+    "--config-sha",
+    "c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848"
+   ],
+   "mark": "marks/check_stamp",
+   "done": [
+    "marks/check_stamp",
+    "records/config.json"
+   ]
+  },
+  {
+   "name": "host_check",
+   "gpu": true,
+   "min_hours": 0.3,
+   "needs": [
+    "marks/check_stamp"
+   ],
+   "args": [
+    "smoke",
+    "--out",
+    "host_check",
+    "--workers",
+    "{W}"
+   ],
+   "mark": "marks/host_check",
+   "done": [
+    "marks/host_check",
+    "host_check/smoke.json"
+   ]
+  },
+  {
+   "name": "data_train",
+   "min_hours": 1.0,
+   "needs": [
+    "marks/host_check"
+   ],
+   "args": [
+    "chain",
+    "--do",
+    "generate --what train --data data --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers {W}",
+    "--do",
+    "label --what train --data data --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers {W}",
+    "--do",
+    "check-labels --what train --data data --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers {W}"
+   ],
+   "mark": "marks/data_train",
+   "done": [
+    "marks/data_train",
+    "data/manifest.json"
+   ],
+   "bundle": {
+    "dir": "data",
+    "file": "bundles/data.tar"
+   }
+  },
+  {
+   "name": "data_thin",
+   "min_hours": 0.3,
+   "needs": [
+    "marks/host_check"
+   ],
+   "args": [
+    "generate",
+    "--what",
+    "thin",
+    "--data",
+    "data_thin",
+    "--config-sha",
+    "c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848",
+    "--workers",
+    "{W}"
+   ],
+   "mark": "marks/data_thin",
+   "done": [
+    "marks/data_thin",
+    "data_thin/manifest.json"
+   ],
+   "bundle": {
+    "dir": "data_thin",
+    "file": "bundles/data_thin.tar"
+   }
+  },
+  {
+   "name": "data_sample",
+   "min_hours": 1.0,
+   "needs": [
+    "marks/host_check"
+   ],
+   "args": [
+    "chain",
+    "--do",
+    "generate --what sample --data data_gate --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers {W}",
+    "--do",
+    "label --what sample --data data_gate --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers {W}",
+    "--do",
+    "check-labels --what sample --data data_gate --config-sha c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848 --workers {W}"
+   ],
+   "mark": "marks/data_sample",
+   "done": [
+    "marks/data_sample",
+    "data_gate/manifest.json",
+    "data_gate/sample.json"
+   ],
+   "bundle": {
+    "dir": "data_gate",
+    "file": "bundles/data_gate.tar"
+   }
+  },
+  {
+   "name": "first_s5",
+   "gpu": true,
+   "min_hours": 0.3,
+   "needs": [
+    "marks/data_train"
+   ],
+   "args": [
+    "train",
+    "--cycle",
+    "first",
+    "--seed",
+    "5",
+    "--data",
+    "data",
+    "--runs",
+    "runs",
+    "--config-sha",
+    "c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848",
+    "--max-hours",
+    "{H}"
+   ],
+   "done": [
+    "runs/fam128_bending_e400/label_free_s5/condense.json"
+   ]
+  },
+  {
+   "name": "second_s5",
+   "gpu": true,
+   "min_hours": 0.3,
+   "needs": [
+    "marks/data_train",
+    "marks/data_thin",
+    "runs/fam128_bending_e400/label_free_s5/condense.json"
+   ],
+   "args": [
+    "train",
+    "--cycle",
+    "second",
+    "--seed",
+    "5",
+    "--data",
+    "data",
+    "--runs",
+    "runs",
+    "--extra-data",
+    "data_thin",
+    "--config-sha",
+    "c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848",
+    "--max-hours",
+    "{H}"
+   ],
+   "done": [
+    "runs/fam128_bending_more_ux/label_free_s5/condense.json"
+   ]
+  },
+  {
+   "name": "first_s6",
+   "gpu": true,
+   "min_hours": 0.3,
+   "needs": [
+    "marks/data_train"
+   ],
+   "args": [
+    "train",
+    "--cycle",
+    "first",
+    "--seed",
+    "6",
+    "--data",
+    "data",
+    "--runs",
+    "runs",
+    "--config-sha",
+    "c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848",
+    "--max-hours",
+    "{H}"
+   ],
+   "done": [
+    "runs/fam128_bending_e400/label_free_s6/condense.json"
+   ]
+  },
+  {
+   "name": "second_s6",
+   "gpu": true,
+   "min_hours": 0.3,
+   "needs": [
+    "marks/data_train",
+    "marks/data_thin",
+    "runs/fam128_bending_e400/label_free_s6/condense.json"
+   ],
+   "args": [
+    "train",
+    "--cycle",
+    "second",
+    "--seed",
+    "6",
+    "--data",
+    "data",
+    "--runs",
+    "runs",
+    "--extra-data",
+    "data_thin",
+    "--config-sha",
+    "c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848",
+    "--max-hours",
+    "{H}"
+   ],
+   "done": [
+    "runs/fam128_bending_more_ux/label_free_s6/condense.json"
+   ]
+  },
+  {
+   "name": "first_s7",
+   "gpu": true,
+   "min_hours": 0.3,
+   "needs": [
+    "marks/data_train"
+   ],
+   "args": [
+    "train",
+    "--cycle",
+    "first",
+    "--seed",
+    "7",
+    "--data",
+    "data",
+    "--runs",
+    "runs",
+    "--config-sha",
+    "c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848",
+    "--max-hours",
+    "{H}"
+   ],
+   "done": [
+    "runs/fam128_bending_e400/label_free_s7/condense.json"
+   ]
+  },
+  {
+   "name": "second_s7",
+   "gpu": true,
+   "min_hours": 0.3,
+   "needs": [
+    "marks/data_train",
+    "marks/data_thin",
+    "runs/fam128_bending_e400/label_free_s7/condense.json"
+   ],
+   "args": [
+    "train",
+    "--cycle",
+    "second",
+    "--seed",
+    "7",
+    "--data",
+    "data",
+    "--runs",
+    "runs",
+    "--extra-data",
+    "data_thin",
+    "--config-sha",
+    "c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848",
+    "--max-hours",
+    "{H}"
+   ],
+   "done": [
+    "runs/fam128_bending_more_ux/label_free_s7/condense.json"
+   ]
+  },
+  {
+   "name": "predict_s5",
+   "gpu": true,
+   "min_hours": 0.3,
+   "needs": [
+    "marks/data_sample",
+    "runs/fam128_bending_more_ux/label_free_s5/condense.json",
+    "runs/fam128_bending_more_ux/label_free_s6/condense.json",
+    "runs/fam128_bending_more_ux/label_free_s7/condense.json"
+   ],
+   "args": [
+    "predict",
+    "--seed",
+    "5",
+    "--runs",
+    "runs",
+    "--data-gate",
+    "data_gate",
+    "--runs-gate",
+    "runs_gate",
+    "--config-sha",
+    "c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848"
+   ],
+   "done": [
+    "runs_gate/label_free_s5/history.json"
+   ]
+  },
+  {
+   "name": "predict_s6",
+   "gpu": true,
+   "min_hours": 0.3,
+   "needs": [
+    "marks/data_sample",
+    "runs/fam128_bending_more_ux/label_free_s5/condense.json",
+    "runs/fam128_bending_more_ux/label_free_s6/condense.json",
+    "runs/fam128_bending_more_ux/label_free_s7/condense.json"
+   ],
+   "args": [
+    "predict",
+    "--seed",
+    "6",
+    "--runs",
+    "runs",
+    "--data-gate",
+    "data_gate",
+    "--runs-gate",
+    "runs_gate",
+    "--config-sha",
+    "c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848"
+   ],
+   "done": [
+    "runs_gate/label_free_s6/history.json"
+   ]
+  },
+  {
+   "name": "predict_s7",
+   "gpu": true,
+   "min_hours": 0.3,
+   "needs": [
+    "marks/data_sample",
+    "runs/fam128_bending_more_ux/label_free_s5/condense.json",
+    "runs/fam128_bending_more_ux/label_free_s6/condense.json",
+    "runs/fam128_bending_more_ux/label_free_s7/condense.json"
+   ],
+   "args": [
+    "predict",
+    "--seed",
+    "7",
+    "--runs",
+    "runs",
+    "--data-gate",
+    "data_gate",
+    "--runs-gate",
+    "runs_gate",
+    "--config-sha",
+    "c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848"
+   ],
+   "done": [
+    "runs_gate/label_free_s7/history.json"
+   ]
+  },
+  {
+   "name": "evaluate_dev",
+   "min_hours": 2.0,
+   "needs": [
+    "marks/data_train",
+    "runs/fam128_bending_more_ux/label_free_s5/condense.json",
+    "runs/fam128_bending_more_ux/label_free_s6/condense.json",
+    "runs/fam128_bending_more_ux/label_free_s7/condense.json"
+   ],
+   "args": [
+    "evaluate",
+    "--what",
+    "dev",
+    "--runs",
+    "runs",
+    "--data",
+    "data",
+    "--config-sha",
+    "c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848",
+    "--workers",
+    "{W}"
+   ],
+   "mark": "marks/evaluate_dev",
+   "done": [
+    "marks/evaluate_dev",
+    "runs/fam128_bending_more_ux/evaluation_seeds_5_6_7.json"
+   ]
+  },
+  {
+   "name": "evaluate_sample",
+   "min_hours": 8.0,
+   "needs": [
+    "marks/data_sample",
+    "runs_gate/label_free_s5/history.json",
+    "runs_gate/label_free_s6/history.json",
+    "runs_gate/label_free_s7/history.json"
+   ],
+   "args": [
+    "evaluate",
+    "--what",
+    "sample",
+    "--runs",
+    "runs_gate",
+    "--data",
+    "data_gate",
+    "--config-sha",
+    "c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848",
+    "--workers",
+    "{W}"
+   ],
+   "mark": "marks/evaluate_sample",
+   "done": [
+    "marks/evaluate_sample",
+    "runs_gate/evaluation_seeds_5_6_7.json"
+   ]
+  },
+  {
+   "name": "verdict",
+   "min_hours": 0.05,
+   "needs": [
+    "marks/evaluate_dev",
+    "marks/evaluate_sample"
+   ],
+   "args": [
+    "verdict",
+    "--runs",
+    "runs",
+    "--data",
+    "data",
+    "--data-gate",
+    "data_gate",
+    "--runs-gate",
+    "runs_gate",
+    "--out",
+    "records",
+    "--config-sha",
+    "c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848",
+    "--final"
+   ],
+   "mark": "marks/verdict",
+   "done": [
+    "marks/verdict",
+    "records/verdict.json",
+    "records/verdict.txt"
+   ]
+  }
+ ],
+ "carry": {
+  "live": [
+   "marks/*",
+   "logs/*.log",
+   "logs/*/*.log",
+   "records/*.json",
+   "records/*.txt",
+   "host_check/smoke.json",
+   "runs/*/label_free_s*/*",
+   "runs/*/evaluation*.json",
+   "runs_gate/label_free_s*/*",
+   "runs_gate/evaluation*.json",
+   "data*/manifest.json",
+   "data*/generate_log.json",
+   "data*/labels/summary.json",
+   "data*/labels/ledger.json",
+   "data_gate/sample.json"
+  ]
+ }
+}

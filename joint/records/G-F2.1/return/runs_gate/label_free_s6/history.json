@@ -1,0 +1,36 @@
+{
+ "gate": "G-F2.1",
+ "config_sha256": "96ff37ce96f2c428eaf17058fe8a7505226e03317920fab993947a0317f51ef0",
+ "data_sha256": "d5e2f1cef947442bb12d349b12dbf01a629b6ec6c9df79461d06025e78edf9fd",
+ "arm": "label_free",
+ "seed": 6,
+ "torch": "2.14.1+cu130",
+ "device": "cuda",
+ "gpu": "NVIDIA A100-SXM4-80GB",
+ "trained_in": {
+  "second": {
+   "preset": "fam128_bending_more_ux",
+   "config_sha256": "be9a2235e691cb724e7a83b6a9292e057dfba4d4e1cbf04e2e86e5713459d951",
+   "state_sha256": "42909a3c93b0729b7c309066153ecfaa71c38c639d51d5f67ee9f584f7aa5511",
+   "epoch": 160,
+   "step": 25600,
+   "extra_data_sha256": "72450ee831153ebc6c717e05469fd07c4e7029b3dcbf02b2329a069ba980d476",
+   "init_from_sha256": "a189f0c3d30c090885d2488098f487c77b121854d311df4f2388b7ba00b3aeea"
+  },
+  "first": {
+   "preset": "fam128_bending_e400",
+   "config_sha256": "de8f4d173097aec0aec9bffac24efadabb75229acdf9c9f40055845dc4ca6a07",
+   "state_sha256": "a189f0c3d30c090885d2488098f487c77b121854d311df4f2388b7ba00b3aeea",
+   "steps": 51200
+  }
+ },
+ "predict_seconds": 403.45,
+ "prediction_files": {
+  "preds.npz": "5b61da90ff4b6b6069f30fdd24e2667e01aab8d6e3351d753a6bd41c669adadf",
+  "preds_condensed.npz": "434a3d8f340ca47fabaffa3fe6d72219291de997660bb0a8ee01b52aa8173ae6",
+  "preds_base.npz": "115e191e02fa78e6a65606d2ff4b2f3f836646b3a8e50e035a43d92565a1f363",
+  "condense.json": "b3b0b4b0fb3c761173dbd363cd292fd3a78447354cd9c238679c52329c506198"
+ },
+ "status": "finished",
+ "written": "2026-11-28T00:16:11+0000"
+}

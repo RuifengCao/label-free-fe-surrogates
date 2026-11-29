@@ -1,0 +1,932 @@
+{
+ "gate": "G-F2.1",
+ "gate_config_sha256": "c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848",
+ "seeds": [
+  5,
+  6,
+  7
+ ],
+ "judged": {
+  "reading": "condensed",
+  "quantity": "abs_curveD_err",
+  "what": "the moment over the reference moment at the same rotation of the measuring ring, minus one, in absolute value (f2/evaluate.py: curveD_err, to first order in that rotation)",
+  "per_seed": [
+   "median",
+   "p90"
+  ],
+  "over": "the pairs (member, level) of the sample",
+  "across_seeds": "median",
+  "lines": {
+   "median": 0.05,
+   "p90": 0.1
+  },
+  "not_finite": "a pair whose evaluation fails or whose value is not finite counts as infinite",
+  "missing": "FAIL if a cycle of a seed stopped on a non-finite value or its predictions on the sample are not finite; INCOMPLETE while a training, a prediction or an evaluation is missing"
+ },
+ "per_seed": {
+  "5": {
+   "median": 0.008372434655725458,
+   "p90": 0.01921983933521161,
+   "max": 0.058682110988293124,
+   "n": 448,
+   "not_finite": 0
+  },
+  "6": {
+   "median": 0.008004702122525575,
+   "p90": 0.01632062011461677,
+   "max": 0.06902364439895203,
+   "n": 448,
+   "not_finite": 0
+  },
+  "7": {
+   "median": 0.009343690599839971,
+   "p90": 0.019689332217268832,
+   "max": 0.06987897837783796,
+   "n": 448,
+   "not_finite": 0
+  }
+ },
+ "runs": {
+  "5": {
+   "first": {
+    "status": "finished",
+    "steps": 51200,
+    "total_steps": 51200,
+    "config_sha256": "de8f4d173097aec0aec9bffac24efadabb75229acdf9c9f40055845dc4ca6a07",
+    "resumes": [],
+    "peak_memory_GiB": 6.198642730712891,
+    "torch": "2.14.1+cu130",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "state": "finished",
+    "training_seconds": 34125.16,
+    "cap_events": 1807,
+    "bursts": 323
+   },
+   "second": {
+    "status": "finished",
+    "steps": 25600,
+    "total_steps": 25600,
+    "config_sha256": "be9a2235e691cb724e7a83b6a9292e057dfba4d4e1cbf04e2e86e5713459d951",
+    "resumes": [],
+    "peak_memory_GiB": 7.467292785644531,
+    "torch": "2.14.1+cu130",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "state": "finished",
+    "training_seconds": 17080.75,
+    "cap_events": 1528,
+    "bursts": 274
+   },
+   "sample": {
+    "status": "finished",
+    "trained_in": {
+     "second": {
+      "preset": "fam128_bending_more_ux",
+      "config_sha256": "be9a2235e691cb724e7a83b6a9292e057dfba4d4e1cbf04e2e86e5713459d951",
+      "state_sha256": "62e2b8645242f79b47b3faa14c03adbd21bc01b56ea68ad710afb105cb9d8aa6",
+      "epoch": 160,
+      "step": 25600,
+      "extra_data_sha256": "72450ee831153ebc6c717e05469fd07c4e7029b3dcbf02b2329a069ba980d476",
+      "init_from_sha256": "160f261d63b3076b8b1396219d6baea2c2b2f70d16d6939a10ac928b08f5d052"
+     },
+     "first": {
+      "preset": "fam128_bending_e400",
+      "config_sha256": "de8f4d173097aec0aec9bffac24efadabb75229acdf9c9f40055845dc4ca6a07",
+      "state_sha256": "160f261d63b3076b8b1396219d6baea2c2b2f70d16d6939a10ac928b08f5d052",
+      "steps": 51200
+     }
+    },
+    "prediction_files": {
+     "preds.npz": "1b6b0b1748534170a3e8570b962a6b43cc4cafb07788f15fa293fcb5059d279b",
+     "preds_condensed.npz": "48c5e98ddd96639fc8ff903b227bccb154d70859bc19d9e616e84371d50fb253",
+     "preds_base.npz": "811d704f72414859a9eea799336571d51e7b93474baf36d2e2f417b617d943a0",
+     "condense.json": "9bdb37bc5da26ca0a15573d1c0f8a7dddc5eb8e5cddb0515ee5ce92baa18d8b7"
+    }
+   }
+  },
+  "6": {
+   "first": {
+    "status": "finished",
+    "steps": 51200,
+    "total_steps": 51200,
+    "config_sha256": "de8f4d173097aec0aec9bffac24efadabb75229acdf9c9f40055845dc4ca6a07",
+    "resumes": [
+     200
+    ],
+    "peak_memory_GiB": 6.1984477043151855,
+    "torch": "2.14.1+cu130",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "state": "finished",
+    "training_seconds": 34264.27,
+    "cap_events": 1123,
+    "bursts": 132
+   },
+   "second": {
+    "status": "finished",
+    "steps": 25600,
+    "total_steps": 25600,
+    "config_sha256": "be9a2235e691cb724e7a83b6a9292e057dfba4d4e1cbf04e2e86e5713459d951",
+    "resumes": [],
+    "peak_memory_GiB": 7.471541881561279,
+    "torch": "2.14.1+cu130",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "state": "finished",
+    "training_seconds": 17146.3,
+    "cap_events": 565,
+    "bursts": 32
+   },
+   "sample": {
+    "status": "finished",
+    "trained_in": {
+     "second": {
+      "preset": "fam128_bending_more_ux",
+      "config_sha256": "be9a2235e691cb724e7a83b6a9292e057dfba4d4e1cbf04e2e86e5713459d951",
+      "state_sha256": "42909a3c93b0729b7c309066153ecfaa71c38c639d51d5f67ee9f584f7aa5511",
+      "epoch": 160,
+      "step": 25600,
+      "extra_data_sha256": "72450ee831153ebc6c717e05469fd07c4e7029b3dcbf02b2329a069ba980d476",
+      "init_from_sha256": "a189f0c3d30c090885d2488098f487c77b121854d311df4f2388b7ba00b3aeea"
+     },
+     "first": {
+      "preset": "fam128_bending_e400",
+      "config_sha256": "de8f4d173097aec0aec9bffac24efadabb75229acdf9c9f40055845dc4ca6a07",
+      "state_sha256": "a189f0c3d30c090885d2488098f487c77b121854d311df4f2388b7ba00b3aeea",
+      "steps": 51200
+     }
+    },
+    "prediction_files": {
+     "preds.npz": "5b61da90ff4b6b6069f30fdd24e2667e01aab8d6e3351d753a6bd41c669adadf",
+     "preds_condensed.npz": "434a3d8f340ca47fabaffa3fe6d72219291de997660bb0a8ee01b52aa8173ae6",
+     "preds_base.npz": "115e191e02fa78e6a65606d2ff4b2f3f836646b3a8e50e035a43d92565a1f363",
+     "condense.json": "b3b0b4b0fb3c761173dbd363cd292fd3a78447354cd9c238679c52329c506198"
+    }
+   }
+  },
+  "7": {
+   "first": {
+    "status": "finished",
+    "steps": 51200,
+    "total_steps": 51200,
+    "config_sha256": "de8f4d173097aec0aec9bffac24efadabb75229acdf9c9f40055845dc4ca6a07",
+    "resumes": [],
+    "peak_memory_GiB": 6.197605609893799,
+    "torch": "2.14.1+cu130",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "state": "finished",
+    "training_seconds": 34300.86,
+    "cap_events": 1377,
+    "bursts": 172
+   },
+   "second": {
+    "status": "finished",
+    "steps": 25600,
+    "total_steps": 25600,
+    "config_sha256": "be9a2235e691cb724e7a83b6a9292e057dfba4d4e1cbf04e2e86e5713459d951",
+    "resumes": [
+     15
+    ],
+    "peak_memory_GiB": 7.424999237060547,
+    "torch": "2.14.1+cu130",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "state": "finished",
+    "training_seconds": 35875.18,
+    "cap_events": 820,
+    "bursts": 94
+   },
+   "sample": {
+    "status": "finished",
+    "trained_in": {
+     "second": {
+      "preset": "fam128_bending_more_ux",
+      "config_sha256": "be9a2235e691cb724e7a83b6a9292e057dfba4d4e1cbf04e2e86e5713459d951",
+      "state_sha256": "d3ee5f35749c182b65053f7f439f821d2569e3f042e7d95b172d71d467973871",
+      "epoch": 160,
+      "step": 25600,
+      "extra_data_sha256": "72450ee831153ebc6c717e05469fd07c4e7029b3dcbf02b2329a069ba980d476",
+      "init_from_sha256": "450f1003172c33772c146ee54b2414d49193b408ef18d2bfbe7e05571f4fef13"
+     },
+     "first": {
+      "preset": "fam128_bending_e400",
+      "config_sha256": "de8f4d173097aec0aec9bffac24efadabb75229acdf9c9f40055845dc4ca6a07",
+      "state_sha256": "450f1003172c33772c146ee54b2414d49193b408ef18d2bfbe7e05571f4fef13",
+      "steps": 51200
+     }
+    },
+    "prediction_files": {
+     "preds.npz": "93538c2ace209fc2dec3abf28e7b3cf1d2ba74a3550777755d1a76632308776a",
+     "preds_condensed.npz": "93ee6a545b2c776bc591f67a078dd630076d49af63f389c7fe7a560a6175632f",
+     "preds_base.npz": "ead35bd99f8b9a0ea13cf6d18577218abcd4f8bafd6355c3197559d2b664b70a",
+     "condense.json": "8a6fb13418d8ea8249bef5e91f9bfd3e4daa487b9ac02912ec35c2eb2be6ec84"
+    }
+   }
+  }
+ },
+ "reported": {
+  "5": {
+   "thin_band": {
+    "median": 0.01299985058634423,
+    "p90": 0.03297675541534876,
+    "max": 0.058682110988293124,
+    "n": 49,
+    "not_finite": 0
+   },
+   "by_level": [
+    {
+     "median": 0.0057633217098896905,
+     "p90": 0.014482032094148315,
+     "max": 0.020902391386734998,
+     "n": 64,
+     "not_finite": 0
+    },
+    {
+     "median": 0.005836512780966863,
+     "p90": 0.01500358708204983,
+     "max": 0.023099506295301886,
+     "n": 64,
+     "not_finite": 0
+    },
+    {
+     "median": 0.006888473689908581,
+     "p90": 0.01789130836384898,
+     "max": 0.025500266835944307,
+     "n": 64,
+     "not_finite": 0
+    },
+    {
+     "median": 0.007923711520930854,
+     "p90": 0.013215551081627308,
+     "max": 0.019349985218962695,
+     "n": 64,
+     "not_finite": 0
+    },
+    {
+     "median": 0.008801532632125353,
+     "p90": 0.01940293278139227,
+     "max": 0.035280618705021416,
+     "n": 64,
+     "not_finite": 0
+    },
+    {
+     "median": 0.010224646756161637,
+     "p90": 0.020069335022699832,
+     "max": 0.04688243002277703,
+     "n": 64,
+     "not_finite": 0
+    },
+    {
+     "median": 0.015647295654560356,
+     "p90": 0.02881201673544847,
+     "max": 0.058682110988293124,
+     "n": 64,
+     "not_finite": 0
+    }
+   ],
+   "errors": [],
+   "not_finite_pairs": [],
+   "worst_members": [
+    [
+     "gate_0003",
+     0.058682110988293124
+    ],
+    [
+     "gate_0002",
+     0.05112668135371301
+    ],
+    [
+     "gate_0051",
+     0.037067550405695426
+    ],
+    [
+     "gate_0059",
+     0.035280618705021416
+    ],
+    [
+     "gate_0021",
+     0.031954056667762076
+    ]
+   ],
+   "condensed": {
+    "abs_curveD_err": {
+     "median": 0.008372434655725458,
+     "p90": 0.01921983933521161,
+     "max": 0.058682110988293124,
+     "n": 448,
+     "not_finite": 0
+    },
+    "abs_curve_err": {
+     "median": 0.004830483439882682,
+     "p90": 0.014167718217910276,
+     "max": 0.055972901743783554,
+     "n": 448,
+     "not_finite": 0
+    },
+    "abs_M_err": {
+     "median": 0.001268482626909484,
+     "p90": 0.008589068082644346,
+     "max": 0.04575493698494726,
+     "n": 448,
+     "not_finite": 0
+    },
+    "ThetaD_err": {
+     "median": 0.010465887171405452,
+     "p90": 0.03226936823089196,
+     "max": 0.06593634476669741,
+     "n": 448,
+     "not_finite": 0
+    },
+    "gap": {
+     "median": 0.0009565381857816086,
+     "p90": 0.0030851130974507445,
+     "max": 0.0141570566306508,
+     "n": 448,
+     "not_finite": 0
+    }
+   },
+   "raw": {
+    "abs_curveD_err": {
+     "median": 0.009659903332553732,
+     "p90": 0.02535784884546157,
+     "max": 0.08484434256846107,
+     "n": 448,
+     "not_finite": 0
+    },
+    "abs_curve_err": {
+     "median": 0.0061031221402890745,
+     "p90": 0.01917951499599227,
+     "max": 0.08180502182195082,
+     "n": 448,
+     "not_finite": 0
+    },
+    "abs_M_err": {
+     "median": 0.0017446901790970637,
+     "p90": 0.008844282003717188,
+     "max": 0.06642063593746772,
+     "n": 448,
+     "not_finite": 0
+    },
+    "ThetaD_err": {
+     "median": 0.01212788749877547,
+     "p90": 0.03576251354018537,
+     "max": 0.08288484396001494,
+     "n": 448,
+     "not_finite": 0
+    },
+    "gap": {
+     "median": 0.0009579479138064522,
+     "p90": 0.003085652741799516,
+     "max": 0.014392203018023133,
+     "n": 448,
+     "not_finite": 0
+    }
+   },
+   "first_order_minus_exact": {
+    "pairs": 448,
+    "median": 0.0001221414432385215,
+    "p90": 0.0014733094633533788,
+    "max": 0.0029317023384898278
+   }
+  },
+  "6": {
+   "thin_band": {
+    "median": 0.011835188411466913,
+    "p90": 0.033094206981347754,
+    "max": 0.06902364439895203,
+    "n": 49,
+    "not_finite": 0
+   },
+   "by_level": [
+    {
+     "median": 0.007098336353289159,
+     "p90": 0.015480726755567232,
+     "max": 0.02098051447304039,
+     "n": 64,
+     "not_finite": 0
+    },
+    {
+     "median": 0.004889809540407075,
+     "p90": 0.012839599601451502,
+     "max": 0.016398078711260533,
+     "n": 64,
+     "not_finite": 0
+    },
+    {
+     "median": 0.007241834765692734,
+     "p90": 0.013961333562621482,
+     "max": 0.019436719597171637,
+     "n": 64,
+     "not_finite": 0
+    },
+    {
+     "median": 0.007293822916976445,
+     "p90": 0.012098985186050971,
+     "max": 0.017101921826790267,
+     "n": 64,
+     "not_finite": 0
+    },
+    {
+     "median": 0.006990540743012086,
+     "p90": 0.017007336339841438,
+     "max": 0.02903519175175795,
+     "n": 64,
+     "not_finite": 0
+    },
+    {
+     "median": 0.00997980306401769,
+     "p90": 0.016078773878958,
+     "max": 0.04340875703404401,
+     "n": 64,
+     "not_finite": 0
+    },
+    {
+     "median": 0.013296710949950885,
+     "p90": 0.025973194823300672,
+     "max": 0.06902364439895203,
+     "n": 64,
+     "not_finite": 0
+    }
+   ],
+   "errors": [],
+   "not_finite_pairs": [],
+   "worst_members": [
+    [
+     "gate_0003",
+     0.06902364439895203
+    ],
+    [
+     "gate_0002",
+     0.06314783791512757
+    ],
+    [
+     "gate_0021",
+     0.03396021648433911
+    ],
+    [
+     "gate_0051",
+     0.03287770460559991
+    ],
+    [
+     "gate_0044",
+     0.0317914022919894
+    ]
+   ],
+   "condensed": {
+    "abs_curveD_err": {
+     "median": 0.008004702122525575,
+     "p90": 0.01632062011461677,
+     "max": 0.06902364439895203,
+     "n": 448,
+     "not_finite": 0
+    },
+    "abs_curve_err": {
+     "median": 0.004359945186772851,
+     "p90": 0.01249250658807975,
+     "max": 0.06505233556329815,
+     "n": 448,
+     "not_finite": 0
+    },
+    "abs_M_err": {
+     "median": 0.0011861316632031382,
+     "p90": 0.007346703049126569,
+     "max": 0.0530510396264221,
+     "n": 448,
+     "not_finite": 0
+    },
+    "ThetaD_err": {
+     "median": 0.009300833428904032,
+     "p90": 0.02783225129304201,
+     "max": 0.07932424576884656,
+     "n": 448,
+     "not_finite": 0
+    },
+    "gap": {
+     "median": 0.0008261649766886051,
+     "p90": 0.002973775615147027,
+     "max": 0.015193636364655075,
+     "n": 448,
+     "not_finite": 0
+    }
+   },
+   "raw": {
+    "abs_curveD_err": {
+     "median": 0.009035754476541147,
+     "p90": 0.021367213226583172,
+     "max": 0.12612957015475312,
+     "n": 448,
+     "not_finite": 0
+    },
+    "abs_curve_err": {
+     "median": 0.0055784884287874426,
+     "p90": 0.016410129663895903,
+     "max": 0.12127506467549054,
+     "n": 448,
+     "not_finite": 0
+    },
+    "abs_M_err": {
+     "median": 0.0016143156208802134,
+     "p90": 0.008659626082489092,
+     "max": 0.09742707033970444,
+     "n": 448,
+     "not_finite": 0
+    },
+    "ThetaD_err": {
+     "median": 0.011195966369182409,
+     "p90": 0.03148991443503316,
+     "max": 0.1165521780253993,
+     "n": 448,
+     "not_finite": 0
+    },
+    "gap": {
+     "median": 0.0008298163434607861,
+     "p90": 0.002978494702867188,
+     "max": 0.0162950832741971,
+     "n": 448,
+     "not_finite": 0
+    }
+   },
+   "first_order_minus_exact": {
+    "pairs": 448,
+    "median": 0.00011869390711255479,
+    "p90": 0.0011628797305300869,
+    "max": 0.0028365395141631833
+   }
+  },
+  "7": {
+   "thin_band": {
+    "median": 0.016808188209604058,
+    "p90": 0.04074301172943509,
+    "max": 0.06987897837783796,
+    "n": 49,
+    "not_finite": 0
+   },
+   "by_level": [
+    {
+     "median": 0.005220250013122152,
+     "p90": 0.014184399407403438,
+     "max": 0.029546249808477976,
+     "n": 64,
+     "not_finite": 0
+    },
+    {
+     "median": 0.006288297679782118,
+     "p90": 0.0187889200152148,
+     "max": 0.029394844029565714,
+     "n": 64,
+     "not_finite": 0
+    },
+    {
+     "median": 0.00944928203492812,
+     "p90": 0.01975285314986146,
+     "max": 0.030206340607874527,
+     "n": 64,
+     "not_finite": 0
+    },
+    {
+     "median": 0.008972590954530069,
+     "p90": 0.01622480356012883,
+     "max": 0.021097580849514186,
+     "n": 64,
+     "not_finite": 0
+    },
+    {
+     "median": 0.007817496184039596,
+     "p90": 0.016089392699214212,
+     "max": 0.028209230506456295,
+     "n": 64,
+     "not_finite": 0
+    },
+    {
+     "median": 0.010994646130030428,
+     "p90": 0.018870311039202274,
+     "max": 0.04897863511804923,
+     "n": 64,
+     "not_finite": 0
+    },
+    {
+     "median": 0.016572306435270856,
+     "p90": 0.03170464256534121,
+     "max": 0.06987897837783796,
+     "n": 64,
+     "not_finite": 0
+    }
+   ],
+   "errors": [],
+   "not_finite_pairs": [],
+   "worst_members": [
+    [
+     "gate_0003",
+     0.06987897837783796
+    ],
+    [
+     "gate_0002",
+     0.06366598168998228
+    ],
+    [
+     "gate_0051",
+     0.04229281398041995
+    ],
+    [
+     "gate_0021",
+     0.04050898840036621
+    ],
+    [
+     "gate_0044",
+     0.03715574085993523
+    ]
+   ],
+   "condensed": {
+    "abs_curveD_err": {
+     "median": 0.009343690599839971,
+     "p90": 0.019689332217268832,
+     "max": 0.06987897837783796,
+     "n": 448,
+     "not_finite": 0
+    },
+    "abs_curve_err": {
+     "median": 0.005385141605659616,
+     "p90": 0.015376205347786522,
+     "max": 0.06623811932324464,
+     "n": 448,
+     "not_finite": 0
+    },
+    "abs_M_err": {
+     "median": 0.001514720657321833,
+     "p90": 0.009632646593497473,
+     "max": 0.05400131964831267,
+     "n": 448,
+     "not_finite": 0
+    },
+    "ThetaD_err": {
+     "median": 0.011525956427655637,
+     "p90": 0.03243104193778597,
+     "max": 0.07767329726360961,
+     "n": 448,
+     "not_finite": 0
+    },
+    "gap": {
+     "median": 0.0011783520561168335,
+     "p90": 0.003413850476978321,
+     "max": 0.016511356864974458,
+     "n": 448,
+     "not_finite": 0
+    }
+   },
+   "raw": {
+    "abs_curveD_err": {
+     "median": 0.010829379175949838,
+     "p90": 0.02541061277788703,
+     "max": 0.12023743483017668,
+     "n": 448,
+     "not_finite": 0
+    },
+    "abs_curve_err": {
+     "median": 0.007212511949191314,
+     "p90": 0.018526759038308607,
+     "max": 0.1159431582661834,
+     "n": 448,
+     "not_finite": 0
+    },
+    "abs_M_err": {
+     "median": 0.0019570340823096277,
+     "p90": 0.01009256859775412,
+     "max": 0.09327896742007868,
+     "n": 448,
+     "not_finite": 0
+    },
+    "ThetaD_err": {
+     "median": 0.013553764389782896,
+     "p90": 0.035630828530623375,
+     "max": 0.11071240497971513,
+     "n": 448,
+     "not_finite": 0
+    },
+    "gap": {
+     "median": 0.001180610481973851,
+     "p90": 0.0034231949467811106,
+     "max": 0.01737267280824871,
+     "n": 448,
+     "not_finite": 0
+    }
+   },
+   "first_order_minus_exact": {
+    "pairs": 448,
+    "median": 0.0001265813751005762,
+    "p90": 0.0013138243405646515,
+    "max": 0.0030118149568729713
+   }
+  }
+ },
+ "exact": {
+  "quantity": "curveD_exact_err",
+  "reading": "condensed",
+  "per_seed": {
+   "5": {
+    "median": 0.008726387943875813,
+    "p90": 0.019697130770448656,
+    "max": 0.06096623666059453,
+    "n": 448,
+    "not_finite": 0
+   },
+   "6": {
+    "median": 0.008295923745056832,
+    "p90": 0.016509900273803547,
+    "max": 0.07186018391311522,
+    "n": 448,
+    "not_finite": 0
+   },
+   "7": {
+    "median": 0.009633754134572625,
+    "p90": 0.02008107981896952,
+    "max": 0.07240817647125408,
+    "n": 448,
+    "not_finite": 0
+   }
+  },
+  "across_seeds": {
+   "median": 0.008726387943875813,
+   "p90": 0.019697130770448656
+  },
+  "same_side_of_each_line": {
+   "median": true,
+   "p90": true
+  }
+ },
+ "statistics": "every statistic is of absolute values over pairs (member, level); a pair whose evaluation failed or whose value is missing or not finite enters as infinite",
+ "failed_seeds": [],
+ "waiting_seeds": [],
+ "sample": {
+  "seed": 20261125,
+  "members": 64,
+  "levels": 7,
+  "pairs": 448,
+  "thin_members": 7,
+  "evaluation_sha256": "0ee80ed5e709d9508410dccc53f340765250a0af0fb716e71b47c11318a6212e",
+  "inputs": {
+   "predictions": {
+    "5": {
+     "preds.npz": "1b6b0b1748534170a3e8570b962a6b43cc4cafb07788f15fa293fcb5059d279b",
+     "preds_condensed.npz": "48c5e98ddd96639fc8ff903b227bccb154d70859bc19d9e616e84371d50fb253",
+     "preds_base.npz": "811d704f72414859a9eea799336571d51e7b93474baf36d2e2f417b617d943a0",
+     "condense.json": "9bdb37bc5da26ca0a15573d1c0f8a7dddc5eb8e5cddb0515ee5ce92baa18d8b7"
+    },
+    "6": {
+     "preds.npz": "5b61da90ff4b6b6069f30fdd24e2667e01aab8d6e3351d753a6bd41c669adadf",
+     "preds_condensed.npz": "434a3d8f340ca47fabaffa3fe6d72219291de997660bb0a8ee01b52aa8173ae6",
+     "preds_base.npz": "115e191e02fa78e6a65606d2ff4b2f3f836646b3a8e50e035a43d92565a1f363",
+     "condense.json": "b3b0b4b0fb3c761173dbd363cd292fd3a78447354cd9c238679c52329c506198"
+    },
+    "7": {
+     "preds.npz": "93538c2ace209fc2dec3abf28e7b3cf1d2ba74a3550777755d1a76632308776a",
+     "preds_condensed.npz": "93ee6a545b2c776bc591f67a078dd630076d49af63f389c7fe7a560a6175632f",
+     "preds_base.npz": "ead35bd99f8b9a0ea13cf6d18577218abcd4f8bafd6355c3197559d2b664b70a",
+     "condense.json": "8a6fb13418d8ea8249bef5e91f9bfd3e4daa487b9ac02912ec35c2eb2be6ec84"
+    }
+   },
+   "manifest_sha256": "ff9d909ebd051fe6a88d83afd24c11dd24ae64b1a763f8c3cbcd4a30f5c04868",
+   "ledger_sha256": "fc02ba9fd8db14ec32594110e28de91043060c83d064c149e1291c6e3e92d17c",
+   "linear_solver": "pardiso"
+  }
+ },
+ "development_members": {
+  "5": {
+   "condensed": {
+    "median": 0.00986204471731189,
+    "p90": 0.02545208283745346,
+    "max": 0.07813919391303736,
+    "n": 217,
+    "not_finite": 0
+   },
+   "raw": {
+    "median": 0.010825437196900323,
+    "p90": 0.033470168109811696,
+    "max": 0.09747941658668102,
+    "n": 217,
+    "not_finite": 0
+   }
+  },
+  "6": {
+   "condensed": {
+    "median": 0.008780981564805668,
+    "p90": 0.021376594948894146,
+    "max": 0.0920765449198977,
+    "n": 217,
+    "not_finite": 0
+   },
+   "raw": {
+    "median": 0.0100174600335603,
+    "p90": 0.02871491696618622,
+    "max": 0.18005199798364657,
+    "n": 217,
+    "not_finite": 0
+   }
+  },
+  "7": {
+   "condensed": {
+    "median": 0.011525293174023954,
+    "p90": 0.02794818459897761,
+    "max": 0.0922279783272466,
+    "n": 217,
+    "not_finite": 0
+   },
+   "raw": {
+    "median": 0.01214821712381009,
+    "p90": 0.036436274513507616,
+    "max": 0.16557178201920197,
+    "n": 217,
+    "not_finite": 0
+   }
+  }
+ },
+ "development": {
+  "members": 31,
+  "evaluation_sha256": "3cb1dcd253c5608017c280c40f8ffc3cccfc694a5dbae4632adcb55dad2a81fa",
+  "inputs": {
+   "predictions": {
+    "5": {
+     "preds.npz": "05ea7595bdca6db08a304b2ec3f9efb4a0cc28af82d22d55bf1bf6db79449c2e",
+     "preds_condensed.npz": "777fa97cc81ada5709f84b3e418501d34c0def6c051fa0824f5b083b14cbe13b",
+     "preds_base.npz": "0982b92c70a633e4c8f1842c6c03ca58f75269b03397dcbd915d4cac2e2c3586",
+     "condense.json": "8cfa32228c8245c4f87be4b95d42f56628e999376e75384f4ea4493100685912"
+    },
+    "6": {
+     "preds.npz": "d19df3d2d45af5bee9e49a03552dd57ec861d3f7cc5b3d3ad2b67200e0109218",
+     "preds_condensed.npz": "f2dd23bccfe234637fdd7b93f76ba6293c9e076d874fc7e81fce2f26ca5b20e4",
+     "preds_base.npz": "349dfd7b63d3708573abd0c7517ce61a04263232a33703c65760aa3a454a1438",
+     "condense.json": "4595c71583fc6674fd95e220d49f50362617d2930e0a12008aa8ea036afaca0d"
+    },
+    "7": {
+     "preds.npz": "aea6defee56cdf990d4fe2d304116cefe679a2dc48ae0b23864bbf2dd7ec3871",
+     "preds_condensed.npz": "13b82c0796681d1533e0a0aa70141406de84fc953d892c536b13e9b6c62bddcc",
+     "preds_base.npz": "4014504eb8c7837b855e1a514f29442c4ce15826d86447ccb466626f52b18eec",
+     "condense.json": "306e92018e94785c0254b090b5a1bc2f80770012783303f27ad96b8d86d42535"
+    }
+   },
+   "manifest_sha256": "d7f64acb4747b7b747512817f29d03053fed677c4af8416c58f5c695fe0eea07",
+   "ledger_sha256": "a3ce6fe4169f7a010ed0e6ff62a73c2d4883287c4b025417360ee0e2e8976b53",
+   "linear_solver": "pardiso"
+  }
+ },
+ "across_seeds": {
+  "median": 0.008372434655725458,
+  "p90": 0.01921983933521161
+ },
+ "verdict": "PASS",
+ "why": "median 0.837% against 5%; p90 1.922% against 10%",
+ "complete": true,
+ "code": {
+  "f21/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "f21/__main__.py": "726bcc6af3e4863f1b45fcc38fd1ce7f6b0ddc8205c1e45cfef2e22f8de38a4b",
+  "f21/config.py": "14e474a842e719fd03213698f86094d30d5815bb351d8a1a3b948182cc5fcb80",
+  "f21/gate.py": "3682494daa50155b8a9347b8d4242ed0247a64e3d66407c9ed3bb9a0f44ccd1c",
+  "f21/smoke.py": "5625993474427e0edb121f8a6bd9c78222d4cdc74fe4d96add97f0e14ffc69b5",
+  "f21/stamp_day.py": "e8a03e629bc48d8e778cccb959461f282c89f032120430dd932ef873296d3c2d",
+  "c2/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "c2/config.py": "f39c7c9bb0b6ef133f8c8b037c8a164870bf186a15ac853d38a53c79fd482d98",
+  "c2/data.py": "e692ec41cbd8d9b24e72554d1be440e137ea3ec8567e834c53c257953a24b98f",
+  "c2/evaluate.py": "60d92fe6b9291da8b2a62a7c32a30834c1299a0e6e77cd78512d20accaf455ff",
+  "c2/family.py": "ca8c205727008ccd01a1ae4963478e1dd6726c676ea1ebd436ec06c5e7e08f0d",
+  "c2/instance.py": "a6c9feb3944f60758e1827ee85e55c4c4c200806c1fa5ade5fb30976737457ba",
+  "c2/model.py": "ccdc8aa50c442218dc92672ed0473049ec12af9800de7e0255abe37d46b50cc0",
+  "c2/torch_energy.py": "9c3ff9e41e54c0561b652aae2b936cbcd8946a91b2536f12f192b32706e03ef1",
+  "c2/train.py": "40b8259b280a635e365f3fa3fc762db9dda555c1cc7627926f0af50aa5415598",
+  "c22/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "c22/condense.py": "c722f56dcd0d929eca4306b50ed34630dbd5b9e0c71464144c8479a71705b1a5",
+  "c22/config.py": "9541e1c6e22cd6739d4cf589defb050d9983c2a537eef1bf44bd73966b339c8c",
+  "c22/data.py": "5f1456856c87d6305952ac9efc0efa76f4975fca7fd68ef134017acd882e4baf",
+  "c22/train.py": "7082ac6a174cb47a0d4e55e48284783106ed9c74b889a669e34a007fc4fd988e",
+  "f1/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "f1/config.py": "12720d13c7cff292d36acab17ad30f3d0226bad3e160ef8eeb48b359df6b72e7",
+  "f1/materials.py": "5ee5ef9af510bfe1acfb561078dc1a2976be37a3514fcb7735d230b3954d94bd",
+  "f2/config.py": "ff2e55b982bfd126da7c021e5848897aa40dd1503f9fb138de31474da5ce3e91",
+  "f2/data.py": "608de8ddd1c02658aa5ddb55946c4c929d0f06a01d86066b574224f1eefbaa2d",
+  "f2/devconfig.py": "8e8b338994dda9c9a1fed460a21665989669366fe2601a27368a4cc5b9f07411",
+  "f2/evaluate.py": "6640f66e5aa11a421a3c70082949e064532847a94a7dac1d2f5911ddaf0a5376",
+  "f2/family.py": "20b2631e1729112d616da07fe5a1e98bec6a2a3901c1058a363d4ee324e1a6dd",
+  "f2/instance.py": "89ff69e0d88610bc9358d6c9b2e4da344d1f20acf58cb4ab82d8c1deb3b20069",
+  "f2/model.py": "5304b4dd3b4a8f6486ca9c6199ff492db1153db9928879d6b3e245efaa296ccb",
+  "f2/precond.py": "124f36527cf4356405ebc20c6073cdf6d04b2fbc6c58dc2184efa40f0035e775",
+  "f2/prolong.py": "794921da644c5cccb84fb71b97f04704e8f0ac0e2b90f28afc8702105974f1dd",
+  "f2/torch_energy.py": "c6dda8e488f5f904d7eab30852d335003396e9b136445b0e6b647a7b69f7261a",
+  "f2/train.py": "00659fec79f824913ac28ffa1d8edf5df9b814411dd63947414764f522c21322",
+  "fejoint/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "fejoint/chs.py": "335fb6adee3df4a4d99fdde9b88cf4134dadb2a74378273393159c5df76d9b88",
+  "fejoint/contact.py": "75885802990155b4634a8be58035658ead51510f0758ad1ce2d2778b5750db8a",
+  "fejoint/hex8i.py": "27e4964ef755c1055fd9159e860db2f7542952fac9e1237053ef3cdd1babc0f7",
+  "fejoint/joint.py": "23b7fb48f9a587384c797b597408e85b8c8e368dad69631af90c16c564a5c044",
+  "fejoint/linsolve.py": "a829f4f5d6becd7c1081db542f3ade923dc95ed7725527a2ad9f948a6eb6739a",
+  "fejoint/nlhex.py": "2f67dfd9603d3bfb400066d4bedbe514223d80468fc3e0b98ba4f7c7951cb522",
+  "fejoint/nlsolve.py": "c1181535a45d9ad0928213ada75c436d2957293c36ae2ae559aee3c82310f788",
+  "fejoint/plasticity.py": "8bfb3d00b558e366d63d4a940146fb34975e81ba7d00d37d3fe8ed30d629d94c",
+  "fejoint/tstub.py": "0d09c29d09d8a7b0318a1b40860a068fecd34ff04a74e1563cceeacc00b51afd",
+  "fejoint/tstub_pl.py": "bcdb509c8695b1aa2c154eb8a98e32758ce85e92a8504cdba7e5b2e65fccd96d",
+  "f1/data/material_bolt_eng.csv": "5b7f1267936b9c731b44cdaf7a22d7a47270a15980e01b51b652d1ee4ae0128b",
+  "f1/data/material_chs_eng.csv": "bd2e5912c9532f4fb754d5d7f9c68d7f3b5f55a9ca51eb3f4481deecb9acb024",
+  "f1/data/material_plate13_eng.csv": "436579d9316dcb4b73fd42fadf0ed9ed080d98e0a4b6e116c7245970d767965e"
+ },
+ "libraries": {
+  "python": "3.13.16",
+  "numpy": "2.4.6",
+  "scipy": "1.16.3",
+  "pypardiso": "0.4.7",
+  "mkl": "2026.2.1",
+  "torch": "2.14.1+cu130"
+ }
+}

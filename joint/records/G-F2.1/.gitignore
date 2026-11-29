@@ -1,0 +1,3 @@
+# The returned records hold a folder named runs/ (the records of the six training cycles); the repository's rule
+# for folders named runs/ does not apply to it.
+!return/runs/

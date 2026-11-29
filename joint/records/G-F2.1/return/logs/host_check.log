@@ -1,0 +1,33 @@
+=== 2026-11-25 18:28:17 session 1: smoke --out host_check --workers 24
+train_0000 9.7 s preload ok
+tested_B-13_nominal 9.8 s preload ok
+train_0001 10.1 s preload ok
+eval_0000 10.4 s preload ok
+trainx_0000 10.2 s preload ok
+trainx_0001 10.4 s preload ok
+eval_0000 32.65 s converged
+tested_B-13_nominal 34.55 s converged
+gate_0000 10.1 s preload ok
+gate_0001 10.4 s preload ok
+gate_0000 33.23 s converged
+gate_0001 41.68 s converged
+start dry label_free_s5 2026-11-25T18:30:16+00:00
+epoch 1/3 step 2 loss 11.9715 3.5 s; cap events 0, bursts 0
+start dry label_free_s5 2026-11-25T18:30:23+00:00
+resumed from epoch 1
+epoch 3/3 step 6 loss 12.9509 0.25 s; cap events 0, bursts 0
+start dry_more_ux label_free_s5 2026-11-25T18:30:26+00:00
+epoch 3/3 step 12 loss 13.3152 0.49 s; cap events 0, bursts 0
+start dry label_free_s6 2026-11-25T18:30:31+00:00
+epoch 3/3 step 6 loss 12.9416 0.24 s; cap events 0, bursts 0
+start dry_more_ux label_free_s6 2026-11-25T18:30:34+00:00
+epoch 3/3 step 12 loss 13.4351 0.49 s; cap events 0, bursts 0
+start dry label_free_s7 2026-11-25T18:30:39+00:00
+epoch 3/3 step 6 loss 12.3499 0.25 s; cap events 0, bursts 0
+start dry_more_ux label_free_s7 2026-11-25T18:30:42+00:00
+epoch 3/3 step 12 loss 13.3857 0.49 s; cap events 0, bursts 0
+eval_0000 evaluated, 1 of 2, 131 s
+tested_B-13_nominal evaluated, 2 of 2, 133 s
+gate_0000 evaluated, 1 of 2, 225 s
+gate_0001 evaluated, 2 of 2, 272 s
+{"ok": true, "checks": {"used_seed_refused": true, "early_seed_refused": true, "late_seed_refused": true, "day_that_has_not_come_refused": true, "nothing_written_by_a_refused_sample": true, "other_configuration_refused_in_the_sample_folder": true, "second_cycle_without_first_refused": true, "other_seed_refused": true, "a_cycle_without_its_predictions_is_not_finished": true, "no_prediction_on_the_sample_before_every_training_has_ended": true, "no_evaluation_of_the_sample_before_every_seed_has_its_record": true, "incomplete_before_the_last_prediction": true, "a_prediction_is_not_made_twice": true, "incomplete_before_the_evaluation": true, "sparse_solver_not_loaded_where_torch_ran": true, "torch_not_loaded_where_the_pools_were_forked": true, "exact_for_the_judged_reading_only": true, "the_evaluations_record_what_they_read": true, "verdict_is_complete": true}, "seconds": {"development_data": 60.5, "sample": 56.9, "training": 31.0, "predictions": 5.2, "evaluations": 415.0}, "stages": {"data": "ended with exit code 0", "train": "ended with exit code 0", "evaluate": "ended with exit code 0"}, "verdict": "FAIL"}

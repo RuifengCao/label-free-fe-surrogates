@@ -1,0 +1,9 @@
+{
+ "gate": "G-F2.1",
+ "gate_config_sha256": "c600a0b2406a5990c67c7893884ac1d985d11439f9285c7a8dde1aa6328f6848",
+ "seed": 20261125,
+ "data_sha256": "d5e2f1cef947442bb12d349b12dbf01a629b6ec6c9df79461d06025e78edf9fd",
+ "members": 64,
+ "draw_sha256": "325209a917c09fda3d71d6e853dcc52a78f0811602283cfdb4c3f062bb08cbab",
+ "written": "2026-11-25T18:49:39+0000"
+}

@@ -1,0 +1,25 @@
+Gate G-F2.1: PASS
+median 0.837% against 5%; p90 1.922% against 10%
+
+judged: condensed reading, abs_curveD_err, per cent; lines median 5, p90 10
+sample: seed 20261125, 64 members, 7 levels, 448 pairs; 7 members in the thin band
+  seed 5: median 0.837  p90 1.922  largest 5.87  pairs not finite 0
+  seed 6: median 0.800  p90 1.632  largest 6.90  pairs not finite 0
+  seed 7: median 0.934  p90 1.969  largest 6.99  pairs not finite 0
+  across seeds (median): median 0.837  p90 1.922
+
+reported, not judged: curveD_exact_err (the reference solved at the predicted rotation of the measuring ring), condensed reading
+  seed 5: median 0.873  p90 1.970  largest 6.10  pairs not finite 0; |judged - exact| in percentage points: median 0.012  p90 0.147  largest 0.29 (448 pairs)
+  seed 6: median 0.830  p90 1.651  largest 7.19  pairs not finite 0; |judged - exact| in percentage points: median 0.012  p90 0.116  largest 0.28 (448 pairs)
+  seed 7: median 0.963  p90 2.008  largest 7.24  pairs not finite 0; |judged - exact| in percentage points: median 0.013  p90 0.131  largest 0.30 (448 pairs)
+  across seeds (median): median 0.873  p90 1.970; on the same side of each line as the judged value: median yes, p90 yes
+
+  runs of seed 5: first finished (9.48 h); second finished (4.74 h); sample finished
+  runs of seed 6: first finished (9.52 h); second finished (4.76 h); sample finished
+  runs of seed 7: first finished (9.53 h); second finished (9.97 h); sample finished
+  reported, seed 5: thin band median 1.300 p90 3.298 largest 5.87 (49 pairs); by level (median) 0.58 0.58 0.69 0.79 0.88 1.02 1.56; worst gate_0003 5.9, gate_0002 5.1, gate_0051 3.7
+  reported, seed 6: thin band median 1.184 p90 3.309 largest 6.90 (49 pairs); by level (median) 0.71 0.49 0.72 0.73 0.70 1.00 1.33; worst gate_0003 6.9, gate_0002 6.3, gate_0021 3.4
+  reported, seed 7: thin band median 1.681 p90 4.074 largest 6.99 (49 pairs); by level (median) 0.52 0.63 0.94 0.90 0.78 1.10 1.66; worst gate_0003 7.0, gate_0002 6.4, gate_0051 4.2
+  development's 31 members, seed 5: condensed median 0.986 p90 2.545 largest 7.81; raw median 1.083 p90 3.347 largest 9.75
+  development's 31 members, seed 6: condensed median 0.878 p90 2.138 largest 9.21; raw median 1.002 p90 2.871 largest 18.01
+  development's 31 members, seed 7: condensed median 1.153 p90 2.795 largest 9.22; raw median 1.215 p90 3.644 largest 16.56
